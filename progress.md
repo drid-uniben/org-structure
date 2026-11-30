@@ -1,7 +1,7 @@
 # DRID Weekly Intern Activity Report
 
-Generated: 2026-11-23
-Window: 2025-11-23 to 2026-11-23 (last 365 days)
+Generated: 2026-11-30
+Window: 2025-11-30 to 2026-11-30 (last 365 days)
 Organization: drid-uniben
 
 ## Summary
@@ -9,7 +9,7 @@ Organization: drid-uniben
 | Intern | Commits in Window | PRs in Window | Active Repos |
 | --- | ---: | ---: | ---: |
 | Omoyakhi Raymond Eshikogie (@Raymond-engr) | 440 | 157 | 13 |
-| Emmanuel Osalotioman Osazuwa (@Osalotioman) | 319 | 55 | 19 |
+| Emmanuel Osalotioman Osazuwa (@Osalotioman) | 338 | 55 | 19 |
 | Genesis Osasenaga Ighalo (@daves-hub) | 21 | 5 | 2 |
 | Light Ebube (@Lyteking) | 6 | 4 | 2 |
 | Ohenhen Isoken Glory (@Glorie27) | 2 | 3 | 2 |
@@ -650,11 +650,105 @@ PRs:
   - [#3](https://github.com/drid-uniben/research-diploma-client/pull/3) Revamps registration flow with waitlist forms and UI tweaks - merged, updated 2026-01-23
 
 ### Emmanuel Osalotioman Osazuwa (@Osalotioman)
-Total commits: 319
+Total commits: 338
 Total PRs: 55
 
 Commits:
-- org-structure (80 commits)
+- drid-intern (92 commits)
+  - [08f6db0](https://github.com/drid-uniben/drid-intern/commit/08f6db05c4cba2fb60c86ff37befffc0237b4df1) Merge pull request #48 from drid-uniben/dependabot/npm_and_yarn/frontend/browserslist-4.29.6 - 2026-11-24
+  - [2b28d45](https://github.com/drid-uniben/drid-intern/commit/2b28d45f28f7e00269159146e572ef308ab81c70) fix(auth): update Zod validation configuration for v4 compatibility - 2026-11-24
+  - [9e8d8fe](https://github.com/drid-uniben/drid-intern/commit/9e8d8fe2335c0b63fadebc1403b1f21244c21c35) Merge pull request #47 from drid-uniben/dependabot/npm_and_yarn/frontend/nanoid-3.3.20 - 2026-11-24
+  - [a1224cb](https://github.com/drid-uniben/drid-intern/commit/a1224cb1ea59aebfb1ea7040606bb4736ab39701) Merge pull request #45 from drid-uniben/dependabot/npm_and_yarn/frontend/humanfs/node-0.16.8 - 2026-11-24
+  - [8520bde](https://github.com/drid-uniben/drid-intern/commit/8520bded04198c8f0a0b8c128b24365e9f9cdc33) Merge pull request #43 from drid-uniben/dependabot/npm_and_yarn/frontend/baseline-browser-mapping-2.11.39 - 2026-11-24
+  - [3bd9a83](https://github.com/drid-uniben/drid-intern/commit/3bd9a83e465d34c48bb57ca77d36babe3f00d160) Merge pull request #42 from drid-uniben/dependabot/npm_and_yarn/frontend/next-16.4.5 - 2026-11-24
+  - [e39d423](https://github.com/drid-uniben/drid-intern/commit/e39d423806f68faadd955b9bac3d56df0eb8bc77) Merge pull request #41 from drid-uniben/dependabot/npm_and_yarn/backend/nodemailer-10.1.4 - 2026-11-24
+  - [07fa996](https://github.com/drid-uniben/drid-intern/commit/07fa9961bd4b67b4bf86992676386838d3966dde) Merge pull request #32 from drid-uniben/dependabot/npm_and_yarn/frontend/picomatch-4.0.4 - 2026-11-24
+  - [6920f78](https://github.com/drid-uniben/drid-intern/commit/6920f783ff0057d942bb7b4deb4b2cdab0c4f7f1) Merge pull request #29 from drid-uniben/dependabot/npm_and_yarn/backend/path-to-regexp-0.1.13 - 2026-11-24
+  - [7196889](https://github.com/drid-uniben/drid-intern/commit/7196889ec24855c4ac9df7513805f7d41a380799) Merge pull request #46 from drid-uniben/dependabot/npm_and_yarn/frontend/js-yaml-4.3.2 - 2026-11-24
+  - [8574957](https://github.com/drid-uniben/drid-intern/commit/85749570c64f95d6520e23c528db96750b36337a) Merge pull request #49 from drid-uniben/dependabot/npm_and_yarn/frontend/babel/core-7.29.13 - 2026-11-24
+  - [a9f3414](https://github.com/drid-uniben/drid-intern/commit/a9f34141590a37fe6e6c7b4bc502d6bb778346cb) Merge pull request #44 from drid-uniben/dependabot/npm_and_yarn/backend/zod-4.6.6 - 2026-11-24
+  - [1f1c711](https://github.com/drid-uniben/drid-intern/commit/1f1c711d32e9bfe49e5453437d8a746a1cf82c34) Merge pull request #30 from drid-uniben/dependabot/npm_and_yarn/frontend/postcss-8.5.14 - 2026-11-24
+  - [3b4a6c2](https://github.com/drid-uniben/drid-intern/commit/3b4a6c29cb20b12777e9942e2819e7cd1692c44a) Merge pull request #25 from drid-uniben/dependabot/npm_and_yarn/backend/uuid-14.0.0 - 2026-11-24
+  - [a3db4c8](https://github.com/drid-uniben/drid-intern/commit/a3db4c8f2503827c2a7b5f335caf2ec1b5e2a608) Merge pull request #28 from drid-uniben/dependabot/npm_and_yarn/frontend/flatted-3.4.2 - 2026-11-24
+  - [6de22c7](https://github.com/drid-uniben/drid-intern/commit/6de22c787a7afec18f8eae9b59236d96530925f3) Merge pull request #27 from drid-uniben/dependabot/npm_and_yarn/backend/defu-6.1.7 - 2026-11-24
+  - [0050d23](https://github.com/drid-uniben/drid-intern/commit/0050d23ce2b8d39b31266f72f776f36da91061a6) Merge pull request #38 from drid-uniben/dependabot/npm_and_yarn/backend/nodemailer-10.0.9 - 2026-11-24
+  - [4808b65](https://github.com/drid-uniben/drid-intern/commit/4808b6589a66e61eec0eb55a9cd46a9954166879) Merge pull request #40 from drid-uniben/dependabot/npm_and_yarn/frontend/source-map-js-1.2.2 - 2026-11-24
+  - [0c25652](https://github.com/drid-uniben/drid-intern/commit/0c256526827a06c8d9c019a9723655201e9675d8) Merge pull request #34 from drid-uniben/dependabot/npm_and_yarn/backend/nodemailer-9.0.1 - 2026-06-23
+  - [c94bc4f](https://github.com/drid-uniben/drid-intern/commit/c94bc4f59a6e1db82de4e93e920f7fbfc052a04c) Merge pull request #26 from drid-uniben/dependabot/npm_and_yarn/frontend/next-16.2.6 - 2026-05-16
+  - [a7c32ac](https://github.com/drid-uniben/drid-intern/commit/a7c32ac43f32e26682fcb322185e27b5ec8e8104) Merge pull request #23 from drid-uniben/dependabot/npm_and_yarn/backend/nodemailer-8.0.5 - 2026-04-13
+  - [31f5679](https://github.com/drid-uniben/drid-intern/commit/31f5679b2fe6325a9fb1a068895dd7ee7f227110) Merge pull request #24 from drid-uniben/dependabot/npm_and_yarn/frontend/next-16.2.3 - 2026-04-13
+  - [563dfaa](https://github.com/drid-uniben/drid-intern/commit/563dfaaf32cd5292f6a4ef870633bd8ca421a822) Merge pull request #6 from drid-uniben/dependabot/npm_and_yarn/frontend/ajv-6.14.0 - 2026-04-06
+  - [eee3b98](https://github.com/drid-uniben/drid-intern/commit/eee3b985dce0a4487a3a98d610e2b53cb71ab6bb) Merge pull request #21 from drid-uniben/dependabot/npm_and_yarn/frontend/next-16.1.7 - 2026-04-06
+  - [1a5c87b](https://github.com/drid-uniben/drid-intern/commit/1a5c87b0f85c5b4e9de80d03eeb42d275235effe) Merge pull request #22 from drid-uniben/dependabot/npm_and_yarn/backend/nodemailer-8.0.4 - 2026-04-06
+  - [71a9deb](https://github.com/drid-uniben/drid-intern/commit/71a9deb84d640f67ff58ba32ac80471f0018a95c) Merge pull request #20 from drid-uniben/dependabot/npm_and_yarn/backend/express-rate-limit-8.2.2 - 2026-03-14
+  - [8de493b](https://github.com/drid-uniben/drid-intern/commit/8de493b14a70c1b1b91bc5c8b1a9ee76a1e54b36) feat: Implement PublicOnlyRoute for authentication handling in login and signup pages - 2026-02-28
+  - [f4f420b](https://github.com/drid-uniben/drid-intern/commit/f4f420b86b14fb8cd500b73b06f9c99bd4e87567) feat: Emails for accepted candidates - 2026-02-28
+  - [0410575](https://github.com/drid-uniben/drid-intern/commit/0410575f9e425496c569c6be5c57a90e9d95740f) fix: Add required error messages to login schema fields - 2026-02-26
+  - [77ab912](https://github.com/drid-uniben/drid-intern/commit/77ab912cbb838a58b6566fab115268972ebf4e4a) feat: Enhance challenge description handling with markdown link validation and rendering - 2026-02-23
+  - [eaae959](https://github.com/drid-uniben/drid-intern/commit/eaae95954b03a0968f9fe9d50aa8dc2b16bd5f69) refactor: Remove redundant dynamic export from challenge pages and add to layout - 2026-02-23
+  - [f5a1020](https://github.com/drid-uniben/drid-intern/commit/f5a1020fd785082c5b2578220a64598468ae964d) feat: Add dynamic export to multiple pages for improved rendering - 2026-02-23
+  - [1732c17](https://github.com/drid-uniben/drid-intern/commit/1732c17c3975eb5243066b71384a3e0b43cf378e) Merge pull request #13 from drid-uniben/fix/update-proxy-logic - 2026-02-23
+  - [1908f54](https://github.com/drid-uniben/drid-intern/commit/1908f545538ccbdd91e116a9cc4fea7846481ea0) fix: Set default value for TRUST_PROXY and enhance parsing logic - 2026-02-23
+  - [b5a9ce3](https://github.com/drid-uniben/drid-intern/commit/b5a9ce3dab4f96b560a110d8c3d1d0f5b7d7b0cf) Merge pull request #12 from drid-uniben/Genesis-patch-1 - 2026-02-23
+  - [af01559](https://github.com/drid-uniben/drid-intern/commit/af015599a10b76e22e4292707c128e40c2bcd6fc) refactor: Remove unused cohort badge from hero section - 2026-02-23
+  - [2c5fd4d](https://github.com/drid-uniben/drid-intern/commit/2c5fd4db67491988a1d624d4ce89461b0939c21a) fix: Restrict deployment trigger to main branch only - 2026-02-22
+  - [f48897f](https://github.com/drid-uniben/drid-intern/commit/f48897f1da6b9a0d26c583d3c7ae704cedf7f74a) fix: Update proxy headers handling and migrate configuration to .mjs format - 2026-02-22
+  - [ac98c9a](https://github.com/drid-uniben/drid-intern/commit/ac98c9abc27ffcc7896144ff115a5ef8ae9d2c61) fix: Enhance error handling for API requests and improve API base URL resolution - 2026-02-22
+  - [7c23996](https://github.com/drid-uniben/drid-intern/commit/7c23996cdfd68ffb4bb3ba7e30042e7d2eee2514) fix: Refactor API URL handling and add proxy route for backend requests - 2026-02-22
+  - [34617ab](https://github.com/drid-uniben/drid-intern/commit/34617ab8486085e595b8ed165abea8d82ef19454) fix: Add NEXT_PUBLIC_API_URL environment variable for frontend CI job - 2026-02-22
+  - [cef3c89](https://github.com/drid-uniben/drid-intern/commit/cef3c89540d182847b342d5b076221001c27a807) fix: Improve API URL validation and add example environment file - 2026-02-22
+  - [4525686](https://github.com/drid-uniben/drid-intern/commit/4525686437fce6d162e436f5131ab0d0147d5e17) fix: Update sender email format in invitation email service - 2026-02-22
+  - [57ca791](https://github.com/drid-uniben/drid-intern/commit/57ca7915588407320a42cc88b1ced55b56808da5) fix: Update environment variable handling for admin credentials in CI workflow and backend config - 2026-02-22
+  - [adc3514](https://github.com/drid-uniben/drid-intern/commit/adc3514a56a0f6c71d113033980a8ad9b183805a) chore: Remove Docker-related files and update deployment workflow - 2026-02-22
+  - [89f33bd](https://github.com/drid-uniben/drid-intern/commit/89f33bdbebc567999f581716a59d1aca2806d398) fix: Update BUILD_REQUIRED environment variable to 2 for deployment - 2026-02-22
+  - [491ec38](https://github.com/drid-uniben/drid-intern/commit/491ec389a08d877fdf4cf90aebc4c2e668e34265) chore: Trigger deploy. - 2026-02-22
+  - [0856ada](https://github.com/drid-uniben/drid-intern/commit/0856ada00aac649e1d0f1da7a183d871ce817c10) fix: Update deployment commands in Dockerfile for proper environment variable handling - 2026-02-22
+  - [050aea6](https://github.com/drid-uniben/drid-intern/commit/050aea68d9bb5550c234769ef149f4b09f219094) feat: Update deployment workflow to include staging branch and fix GitHub token usage - 2026-02-22
+  - [8322b2b](https://github.com/drid-uniben/drid-intern/commit/8322b2b73f130a00a935b5c543c7e9db2e2d0c09) feat: Add ALLOWED_ORIGINS environment variable for CORS configuration - 2026-02-22
+  - [b2f793f](https://github.com/drid-uniben/drid-intern/commit/b2f793fda680d5d49875dfa4600a71efff3f11b1) feat: Add CohortDeadlineEditor component for managing cohort deadlines - 2026-02-22
+  - [82b6032](https://github.com/drid-uniben/drid-intern/commit/82b6032d5609280b3df4f55a2bd794d6dfa87d3f) feat: Implement rate limiting for API, authentication, and submissions with environment configuration - 2026-02-22
+  - [1c9efd2](https://github.com/drid-uniben/drid-intern/commit/1c9efd2117d91ec3800a551cf26920000e3b6780) feat: Refactor submission handling and add public submission form with requirements validation - 2026-02-22
+  - [be30c92](https://github.com/drid-uniben/drid-intern/commit/be30c923086579d099ba03eae5adebc15c66d1f5) chore: Add GitHub Actions workflow for container deployment - 2026-02-22
+  - [5e4eeb9](https://github.com/drid-uniben/drid-intern/commit/5e4eeb948d94627a3a33f5f7b2b334c7b7d59566) chore: Update issue templates and contributing guidelines for clarity and consistency - 2026-02-22
+  - [d66baa9](https://github.com/drid-uniben/drid-intern/commit/d66baa9c7e9cfc5249013875a2b4d0652f6235a2) chore: Update example env for backend - 2026-02-22
+  - [2021a5b](https://github.com/drid-uniben/drid-intern/commit/2021a5ba4d2274bf96ae59d3336c153bb4ce6c3d) chore: Test pre-commit hook. - 2026-02-22
+  - [d0b6c8a](https://github.com/drid-uniben/drid-intern/commit/d0b6c8a95b64cc75eec41bc23b1eacfb9dfceb3a) chore: Test pre-commit hook. - 2026-02-22
+  - [7c5b730](https://github.com/drid-uniben/drid-intern/commit/7c5b73043ce51ee9379332ee0b5af0cb9b80a2c8) chore: Add example env for backend - 2026-02-22
+  - [71f2ada](https://github.com/drid-uniben/drid-intern/commit/71f2ada61f83b9a8e23558d886fc6a764d7ada29) chore: Test pre-commit hook. - 2026-02-22
+  - [aedbb5d](https://github.com/drid-uniben/drid-intern/commit/aedbb5da289bb33061b0249d36e06cbe5507ca30) chore: Test pre-commit hook. - 2026-02-22
+  - [73bb5bd](https://github.com/drid-uniben/drid-intern/commit/73bb5bd123d17132148dcc45f3e971d9300b4fb1) chore: update project references and improve contributing documentation - 2026-02-22
+  - [0cd54ed](https://github.com/drid-uniben/drid-intern/commit/0cd54ed30bf9a02d070bb0b68fcec0f6d52afcd5) refactor: migrate authentication and state management to zustand - 2026-02-22
+  - [1a3d89d](https://github.com/drid-uniben/drid-intern/commit/1a3d89d2c4ab6f3c911ecbe062b7e5ed52a6cfb4) refactor: remove staff login link from the home page - 2026-02-22
+  - [9c96504](https://github.com/drid-uniben/drid-intern/commit/9c9650454ba03ee9d0de105aa4ffbe5af16bc495) feat: refactor challenge categories to use dynamic strings instead of enums - 2026-02-21
+  - [2c70048](https://github.com/drid-uniben/drid-intern/commit/2c70048d83abf2e43d1ac7f93de9fc6a03d19422) chore: Destructive migration, needs edit before push - 2026-02-21
+  - [2b226de](https://github.com/drid-uniben/drid-intern/commit/2b226de651ef59fc819ca516935ca777832f7a26) chore: Add contributing.md - 2026-02-21
+  - [ce7b375](https://github.com/drid-uniben/drid-intern/commit/ce7b3751a81db81966bb4465d157f1b561a8a81a) refactor: Enhance invitation link generation and streamline navigation in admin forms - 2026-02-21
+  - [f1d5cc3](https://github.com/drid-uniben/drid-intern/commit/f1d5cc3286b6737ba402a7dc28f4dd40f317a9c0) refactor: Update Dockerfile CMD to use direct path for prisma migrate deploy - 2026-02-21
+  - [bc78690](https://github.com/drid-uniben/drid-intern/commit/bc7869017dce67388d2c8ff63f1cfb662667cb22) refactor: Update Dockerfile to remove unnecessary prune step and modify CMD for migration deployment - 2026-02-21
+  - [aaf18ea](https://github.com/drid-uniben/drid-intern/commit/aaf18eaf2e716b16cf09d8fc24115998ba69fce4) refactor: Simplify Dockerfile by removing unnecessary production dependencies and streamlining the build process - 2026-02-21
+  - [41d25fc](https://github.com/drid-uniben/drid-intern/commit/41d25fc058e5f77268f8c7017d77454f1a532461) refactor: Update Dockerfile to remove DATABASE_URL and prisma generate step; streamline production dependencies - 2026-02-21
+  - [69ceafd](https://github.com/drid-uniben/drid-intern/commit/69ceafdd17397cfa22090cfdbaf5b77a7a5d6b31) refactor: Simplify RouteGuard logic by removing local state and consolidating session checks - 2026-02-21
+  - [7dd2e21](https://github.com/drid-uniben/drid-intern/commit/7dd2e2142f5fa57fa51c8777cf7a794612d8f354) feat: Enhance RouteGuard with token validation and clear auth storage; add password visibility toggle in LoginForm - 2026-02-21
+  - [79425f6](https://github.com/drid-uniben/drid-intern/commit/79425f623ae2786390c0d2f4e2cf7cdcc5c5286e) feat: Add request logger to backend - 2026-02-21
+  - [d7a8c6f](https://github.com/drid-uniben/drid-intern/commit/d7a8c6f630f0ce2f06b82ea9f95f8559dafc5de4) chore: Update backend dockerfile - 2026-02-21
+  - [f1d4d95](https://github.com/drid-uniben/drid-intern/commit/f1d4d956932d4e0eaf1a7b7ed4a0ef4079c3ca1c) chore: Update backend dockerfile - 2026-02-21
+  - [70a514d](https://github.com/drid-uniben/drid-intern/commit/70a514de1c811b2ee8209bc88fb53a9ae7396aa9) chore: Update backend dockerfile - 2026-02-21
+  - [e471163](https://github.com/drid-uniben/drid-intern/commit/e471163e5a4974302df5370c67e0d634b3925d4a) chore: Update backend dockerfile - 2026-02-21
+  - [b1ba78c](https://github.com/drid-uniben/drid-intern/commit/b1ba78c164d4eae5a828e7a2b8f903bbf01c5fd7) chore: Update dockerfile fot backend - 2026-02-21
+  - [d785f1d](https://github.com/drid-uniben/drid-intern/commit/d785f1d87836f0383ce0e21e12bd276ab6c4cfdb) chore: Update dockerfile to prod level - 2026-02-21
+  - [7d14ef0](https://github.com/drid-uniben/drid-intern/commit/7d14ef0e5e08b8e8833fbba646b9b71e35cb576b) Fixes: - 2026-02-20
+  - [ad2de03](https://github.com/drid-uniben/drid-intern/commit/ad2de03e327d2cd575f69cf9610ae8177ef440a4) feat: Prototype3 - 2026-02-20
+  - [b3cd34a](https://github.com/drid-uniben/drid-intern/commit/b3cd34ae96527460eabe0eb074fe45d59d0aa0b2) feat: Prototype2 - 2026-02-20
+  - [ec400a5](https://github.com/drid-uniben/drid-intern/commit/ec400a54eaa3b23855b1a1245c8d8193d75257ce) feat: Prototype1 - 2026-02-20
+  - [c7f816b](https://github.com/drid-uniben/drid-intern/commit/c7f816bb66b5ed8ceacb4d97790491f702c29f86) chore: Ignore docs - 2026-02-20
+  - [183e43f](https://github.com/drid-uniben/drid-intern/commit/183e43f26b35e3b91ba75cc1a3cd0ec57b6a380c) ci: Collaboration workflows - 2026-02-20
+  - [02421cf](https://github.com/drid-uniben/drid-intern/commit/02421cf2433e1040d0b2634c92d98f7098c424c1) chore: Add staging branch to ci trigger - 2026-02-20
+  - [d3c4b2c](https://github.com/drid-uniben/drid-intern/commit/d3c4b2c124bd2d2b24c6c6745ebb8c73b0284b5c) feat: Add Docker for containerization - 2026-02-20
+  - [1640501](https://github.com/drid-uniben/drid-intern/commit/1640501d44804536051e60646ad8b86329cdefcb) init: Scaffold backend - 2026-02-20
+  - [7d5c6b2](https://github.com/drid-uniben/drid-intern/commit/7d5c6b23b8ce6456ada864513495ff1919e8f53b) ci: CI workflow to build and lint frontend/backend - 2026-02-20
+  - [bb8089d](https://github.com/drid-uniben/drid-intern/commit/bb8089d85b5bc36e7f4750695ecb22f810b7487f) init: Scaffold frontend - 2026-02-20
+- org-structure (81 commits)
+  - [23bf663](https://github.com/drid-uniben/org-structure/commit/23bf663ee05e00c7c9ef4f00b744b6e733b3d2f2) chore(report): update weekly intern progress - 2026-11-23
   - [e427d1b](https://github.com/drid-uniben/org-structure/commit/e427d1be4546b15d7c8a4664601e6e150e40b225) chore(report): update weekly intern progress - 2026-11-16
   - [8aa01b1](https://github.com/drid-uniben/org-structure/commit/8aa01b13f962a969eb8a1a60d8aae79cbfe3318e) chore(report): update weekly intern progress - 2026-11-09
   - [14b1895](https://github.com/drid-uniben/org-structure/commit/14b18953880a4d8f29f90f9e622d16a5d1fb256d) chore(report): update weekly intern progress - 2026-11-02
@@ -735,81 +829,6 @@ Commits:
   - [4170ed7](https://github.com/drid-uniben/org-structure/commit/4170ed7c7c239ffc9abbbd2c099881b2fcf86075) chore: Add file extension. - 2026-02-05
   - [eb42c3b](https://github.com/drid-uniben/org-structure/commit/eb42c3b8500123f043f98420ef4ef893219a9bc9) feat: Update README and add track-repo-rename documentation for repo restructuring - 2026-02-05
   - [6a58b64](https://github.com/drid-uniben/org-structure/commit/6a58b64e8a57e04767a3d62c85d9068d1d358536) Initial commit - 2026-02-05
-- drid-intern (74 commits)
-  - [0c25652](https://github.com/drid-uniben/drid-intern/commit/0c256526827a06c8d9c019a9723655201e9675d8) Merge pull request #34 from drid-uniben/dependabot/npm_and_yarn/backend/nodemailer-9.0.1 - 2026-06-23
-  - [c94bc4f](https://github.com/drid-uniben/drid-intern/commit/c94bc4f59a6e1db82de4e93e920f7fbfc052a04c) Merge pull request #26 from drid-uniben/dependabot/npm_and_yarn/frontend/next-16.2.6 - 2026-05-16
-  - [a7c32ac](https://github.com/drid-uniben/drid-intern/commit/a7c32ac43f32e26682fcb322185e27b5ec8e8104) Merge pull request #23 from drid-uniben/dependabot/npm_and_yarn/backend/nodemailer-8.0.5 - 2026-04-13
-  - [31f5679](https://github.com/drid-uniben/drid-intern/commit/31f5679b2fe6325a9fb1a068895dd7ee7f227110) Merge pull request #24 from drid-uniben/dependabot/npm_and_yarn/frontend/next-16.2.3 - 2026-04-13
-  - [563dfaa](https://github.com/drid-uniben/drid-intern/commit/563dfaaf32cd5292f6a4ef870633bd8ca421a822) Merge pull request #6 from drid-uniben/dependabot/npm_and_yarn/frontend/ajv-6.14.0 - 2026-04-06
-  - [eee3b98](https://github.com/drid-uniben/drid-intern/commit/eee3b985dce0a4487a3a98d610e2b53cb71ab6bb) Merge pull request #21 from drid-uniben/dependabot/npm_and_yarn/frontend/next-16.1.7 - 2026-04-06
-  - [1a5c87b](https://github.com/drid-uniben/drid-intern/commit/1a5c87b0f85c5b4e9de80d03eeb42d275235effe) Merge pull request #22 from drid-uniben/dependabot/npm_and_yarn/backend/nodemailer-8.0.4 - 2026-04-06
-  - [71a9deb](https://github.com/drid-uniben/drid-intern/commit/71a9deb84d640f67ff58ba32ac80471f0018a95c) Merge pull request #20 from drid-uniben/dependabot/npm_and_yarn/backend/express-rate-limit-8.2.2 - 2026-03-14
-  - [8de493b](https://github.com/drid-uniben/drid-intern/commit/8de493b14a70c1b1b91bc5c8b1a9ee76a1e54b36) feat: Implement PublicOnlyRoute for authentication handling in login and signup pages - 2026-02-28
-  - [f4f420b](https://github.com/drid-uniben/drid-intern/commit/f4f420b86b14fb8cd500b73b06f9c99bd4e87567) feat: Emails for accepted candidates - 2026-02-28
-  - [0410575](https://github.com/drid-uniben/drid-intern/commit/0410575f9e425496c569c6be5c57a90e9d95740f) fix: Add required error messages to login schema fields - 2026-02-26
-  - [77ab912](https://github.com/drid-uniben/drid-intern/commit/77ab912cbb838a58b6566fab115268972ebf4e4a) feat: Enhance challenge description handling with markdown link validation and rendering - 2026-02-23
-  - [eaae959](https://github.com/drid-uniben/drid-intern/commit/eaae95954b03a0968f9fe9d50aa8dc2b16bd5f69) refactor: Remove redundant dynamic export from challenge pages and add to layout - 2026-02-23
-  - [f5a1020](https://github.com/drid-uniben/drid-intern/commit/f5a1020fd785082c5b2578220a64598468ae964d) feat: Add dynamic export to multiple pages for improved rendering - 2026-02-23
-  - [1732c17](https://github.com/drid-uniben/drid-intern/commit/1732c17c3975eb5243066b71384a3e0b43cf378e) Merge pull request #13 from drid-uniben/fix/update-proxy-logic - 2026-02-23
-  - [1908f54](https://github.com/drid-uniben/drid-intern/commit/1908f545538ccbdd91e116a9cc4fea7846481ea0) fix: Set default value for TRUST_PROXY and enhance parsing logic - 2026-02-23
-  - [b5a9ce3](https://github.com/drid-uniben/drid-intern/commit/b5a9ce3dab4f96b560a110d8c3d1d0f5b7d7b0cf) Merge pull request #12 from drid-uniben/Genesis-patch-1 - 2026-02-23
-  - [af01559](https://github.com/drid-uniben/drid-intern/commit/af015599a10b76e22e4292707c128e40c2bcd6fc) refactor: Remove unused cohort badge from hero section - 2026-02-23
-  - [2c5fd4d](https://github.com/drid-uniben/drid-intern/commit/2c5fd4db67491988a1d624d4ce89461b0939c21a) fix: Restrict deployment trigger to main branch only - 2026-02-22
-  - [f48897f](https://github.com/drid-uniben/drid-intern/commit/f48897f1da6b9a0d26c583d3c7ae704cedf7f74a) fix: Update proxy headers handling and migrate configuration to .mjs format - 2026-02-22
-  - [ac98c9a](https://github.com/drid-uniben/drid-intern/commit/ac98c9abc27ffcc7896144ff115a5ef8ae9d2c61) fix: Enhance error handling for API requests and improve API base URL resolution - 2026-02-22
-  - [7c23996](https://github.com/drid-uniben/drid-intern/commit/7c23996cdfd68ffb4bb3ba7e30042e7d2eee2514) fix: Refactor API URL handling and add proxy route for backend requests - 2026-02-22
-  - [34617ab](https://github.com/drid-uniben/drid-intern/commit/34617ab8486085e595b8ed165abea8d82ef19454) fix: Add NEXT_PUBLIC_API_URL environment variable for frontend CI job - 2026-02-22
-  - [cef3c89](https://github.com/drid-uniben/drid-intern/commit/cef3c89540d182847b342d5b076221001c27a807) fix: Improve API URL validation and add example environment file - 2026-02-22
-  - [4525686](https://github.com/drid-uniben/drid-intern/commit/4525686437fce6d162e436f5131ab0d0147d5e17) fix: Update sender email format in invitation email service - 2026-02-22
-  - [57ca791](https://github.com/drid-uniben/drid-intern/commit/57ca7915588407320a42cc88b1ced55b56808da5) fix: Update environment variable handling for admin credentials in CI workflow and backend config - 2026-02-22
-  - [adc3514](https://github.com/drid-uniben/drid-intern/commit/adc3514a56a0f6c71d113033980a8ad9b183805a) chore: Remove Docker-related files and update deployment workflow - 2026-02-22
-  - [89f33bd](https://github.com/drid-uniben/drid-intern/commit/89f33bdbebc567999f581716a59d1aca2806d398) fix: Update BUILD_REQUIRED environment variable to 2 for deployment - 2026-02-22
-  - [491ec38](https://github.com/drid-uniben/drid-intern/commit/491ec389a08d877fdf4cf90aebc4c2e668e34265) chore: Trigger deploy. - 2026-02-22
-  - [0856ada](https://github.com/drid-uniben/drid-intern/commit/0856ada00aac649e1d0f1da7a183d871ce817c10) fix: Update deployment commands in Dockerfile for proper environment variable handling - 2026-02-22
-  - [050aea6](https://github.com/drid-uniben/drid-intern/commit/050aea68d9bb5550c234769ef149f4b09f219094) feat: Update deployment workflow to include staging branch and fix GitHub token usage - 2026-02-22
-  - [8322b2b](https://github.com/drid-uniben/drid-intern/commit/8322b2b73f130a00a935b5c543c7e9db2e2d0c09) feat: Add ALLOWED_ORIGINS environment variable for CORS configuration - 2026-02-22
-  - [b2f793f](https://github.com/drid-uniben/drid-intern/commit/b2f793fda680d5d49875dfa4600a71efff3f11b1) feat: Add CohortDeadlineEditor component for managing cohort deadlines - 2026-02-22
-  - [82b6032](https://github.com/drid-uniben/drid-intern/commit/82b6032d5609280b3df4f55a2bd794d6dfa87d3f) feat: Implement rate limiting for API, authentication, and submissions with environment configuration - 2026-02-22
-  - [1c9efd2](https://github.com/drid-uniben/drid-intern/commit/1c9efd2117d91ec3800a551cf26920000e3b6780) feat: Refactor submission handling and add public submission form with requirements validation - 2026-02-22
-  - [be30c92](https://github.com/drid-uniben/drid-intern/commit/be30c923086579d099ba03eae5adebc15c66d1f5) chore: Add GitHub Actions workflow for container deployment - 2026-02-22
-  - [5e4eeb9](https://github.com/drid-uniben/drid-intern/commit/5e4eeb948d94627a3a33f5f7b2b334c7b7d59566) chore: Update issue templates and contributing guidelines for clarity and consistency - 2026-02-22
-  - [d66baa9](https://github.com/drid-uniben/drid-intern/commit/d66baa9c7e9cfc5249013875a2b4d0652f6235a2) chore: Update example env for backend - 2026-02-22
-  - [2021a5b](https://github.com/drid-uniben/drid-intern/commit/2021a5ba4d2274bf96ae59d3336c153bb4ce6c3d) chore: Test pre-commit hook. - 2026-02-22
-  - [d0b6c8a](https://github.com/drid-uniben/drid-intern/commit/d0b6c8a95b64cc75eec41bc23b1eacfb9dfceb3a) chore: Test pre-commit hook. - 2026-02-22
-  - [7c5b730](https://github.com/drid-uniben/drid-intern/commit/7c5b73043ce51ee9379332ee0b5af0cb9b80a2c8) chore: Add example env for backend - 2026-02-22
-  - [71f2ada](https://github.com/drid-uniben/drid-intern/commit/71f2ada61f83b9a8e23558d886fc6a764d7ada29) chore: Test pre-commit hook. - 2026-02-22
-  - [aedbb5d](https://github.com/drid-uniben/drid-intern/commit/aedbb5da289bb33061b0249d36e06cbe5507ca30) chore: Test pre-commit hook. - 2026-02-22
-  - [73bb5bd](https://github.com/drid-uniben/drid-intern/commit/73bb5bd123d17132148dcc45f3e971d9300b4fb1) chore: update project references and improve contributing documentation - 2026-02-22
-  - [0cd54ed](https://github.com/drid-uniben/drid-intern/commit/0cd54ed30bf9a02d070bb0b68fcec0f6d52afcd5) refactor: migrate authentication and state management to zustand - 2026-02-22
-  - [1a3d89d](https://github.com/drid-uniben/drid-intern/commit/1a3d89d2c4ab6f3c911ecbe062b7e5ed52a6cfb4) refactor: remove staff login link from the home page - 2026-02-22
-  - [9c96504](https://github.com/drid-uniben/drid-intern/commit/9c9650454ba03ee9d0de105aa4ffbe5af16bc495) feat: refactor challenge categories to use dynamic strings instead of enums - 2026-02-21
-  - [2c70048](https://github.com/drid-uniben/drid-intern/commit/2c70048d83abf2e43d1ac7f93de9fc6a03d19422) chore: Destructive migration, needs edit before push - 2026-02-21
-  - [2b226de](https://github.com/drid-uniben/drid-intern/commit/2b226de651ef59fc819ca516935ca777832f7a26) chore: Add contributing.md - 2026-02-21
-  - [ce7b375](https://github.com/drid-uniben/drid-intern/commit/ce7b3751a81db81966bb4465d157f1b561a8a81a) refactor: Enhance invitation link generation and streamline navigation in admin forms - 2026-02-21
-  - [f1d5cc3](https://github.com/drid-uniben/drid-intern/commit/f1d5cc3286b6737ba402a7dc28f4dd40f317a9c0) refactor: Update Dockerfile CMD to use direct path for prisma migrate deploy - 2026-02-21
-  - [bc78690](https://github.com/drid-uniben/drid-intern/commit/bc7869017dce67388d2c8ff63f1cfb662667cb22) refactor: Update Dockerfile to remove unnecessary prune step and modify CMD for migration deployment - 2026-02-21
-  - [aaf18ea](https://github.com/drid-uniben/drid-intern/commit/aaf18eaf2e716b16cf09d8fc24115998ba69fce4) refactor: Simplify Dockerfile by removing unnecessary production dependencies and streamlining the build process - 2026-02-21
-  - [41d25fc](https://github.com/drid-uniben/drid-intern/commit/41d25fc058e5f77268f8c7017d77454f1a532461) refactor: Update Dockerfile to remove DATABASE_URL and prisma generate step; streamline production dependencies - 2026-02-21
-  - [69ceafd](https://github.com/drid-uniben/drid-intern/commit/69ceafdd17397cfa22090cfdbaf5b77a7a5d6b31) refactor: Simplify RouteGuard logic by removing local state and consolidating session checks - 2026-02-21
-  - [7dd2e21](https://github.com/drid-uniben/drid-intern/commit/7dd2e2142f5fa57fa51c8777cf7a794612d8f354) feat: Enhance RouteGuard with token validation and clear auth storage; add password visibility toggle in LoginForm - 2026-02-21
-  - [79425f6](https://github.com/drid-uniben/drid-intern/commit/79425f623ae2786390c0d2f4e2cf7cdcc5c5286e) feat: Add request logger to backend - 2026-02-21
-  - [d7a8c6f](https://github.com/drid-uniben/drid-intern/commit/d7a8c6f630f0ce2f06b82ea9f95f8559dafc5de4) chore: Update backend dockerfile - 2026-02-21
-  - [f1d4d95](https://github.com/drid-uniben/drid-intern/commit/f1d4d956932d4e0eaf1a7b7ed4a0ef4079c3ca1c) chore: Update backend dockerfile - 2026-02-21
-  - [70a514d](https://github.com/drid-uniben/drid-intern/commit/70a514de1c811b2ee8209bc88fb53a9ae7396aa9) chore: Update backend dockerfile - 2026-02-21
-  - [e471163](https://github.com/drid-uniben/drid-intern/commit/e471163e5a4974302df5370c67e0d634b3925d4a) chore: Update backend dockerfile - 2026-02-21
-  - [b1ba78c](https://github.com/drid-uniben/drid-intern/commit/b1ba78c164d4eae5a828e7a2b8f903bbf01c5fd7) chore: Update dockerfile fot backend - 2026-02-21
-  - [d785f1d](https://github.com/drid-uniben/drid-intern/commit/d785f1d87836f0383ce0e21e12bd276ab6c4cfdb) chore: Update dockerfile to prod level - 2026-02-21
-  - [7d14ef0](https://github.com/drid-uniben/drid-intern/commit/7d14ef0e5e08b8e8833fbba646b9b71e35cb576b) Fixes: - 2026-02-20
-  - [ad2de03](https://github.com/drid-uniben/drid-intern/commit/ad2de03e327d2cd575f69cf9610ae8177ef440a4) feat: Prototype3 - 2026-02-20
-  - [b3cd34a](https://github.com/drid-uniben/drid-intern/commit/b3cd34ae96527460eabe0eb074fe45d59d0aa0b2) feat: Prototype2 - 2026-02-20
-  - [ec400a5](https://github.com/drid-uniben/drid-intern/commit/ec400a54eaa3b23855b1a1245c8d8193d75257ce) feat: Prototype1 - 2026-02-20
-  - [c7f816b](https://github.com/drid-uniben/drid-intern/commit/c7f816bb66b5ed8ceacb4d97790491f702c29f86) chore: Ignore docs - 2026-02-20
-  - [183e43f](https://github.com/drid-uniben/drid-intern/commit/183e43f26b35e3b91ba75cc1a3cd0ec57b6a380c) ci: Collaboration workflows - 2026-02-20
-  - [02421cf](https://github.com/drid-uniben/drid-intern/commit/02421cf2433e1040d0b2634c92d98f7098c424c1) chore: Add staging branch to ci trigger - 2026-02-20
-  - [d3c4b2c](https://github.com/drid-uniben/drid-intern/commit/d3c4b2c124bd2d2b24c6c6745ebb8c73b0284b5c) feat: Add Docker for containerization - 2026-02-20
-  - [1640501](https://github.com/drid-uniben/drid-intern/commit/1640501d44804536051e60646ad8b86329cdefcb) init: Scaffold backend - 2026-02-20
-  - [7d5c6b2](https://github.com/drid-uniben/drid-intern/commit/7d5c6b23b8ce6456ada864513495ff1919e8f53b) ci: CI workflow to build and lint frontend/backend - 2026-02-20
-  - [bb8089d](https://github.com/drid-uniben/drid-intern/commit/bb8089d85b5bc36e7f4750695ecb22f810b7487f) init: Scaffold frontend - 2026-02-20
 - drid-con-ticket (33 commits)
   - [9e90cf2](https://github.com/drid-uniben/drid-con-ticket/commit/9e90cf2eba8daa6a12be5c16312b59c7efa3d241) chore: Add security policy - 2026-02-16
   - [fc709a2](https://github.com/drid-uniben/drid-con-ticket/commit/fc709a25d459ad6a227a1cd4224e770dd2a1846f) chore: Delete no longer useful doc files since new contribution flow will be its successor - 2026-02-16
