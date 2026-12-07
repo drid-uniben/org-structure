@@ -1,17 +1,17 @@
 # DRID Weekly Intern Activity Report
 
-Generated: 2026-11-30
-Window: 2025-11-30 to 2026-11-30 (last 365 days)
+Generated: 2026-12-07
+Window: 2025-12-07 to 2026-12-07 (last 365 days)
 Organization: drid-uniben
 
 ## Summary
 
 | Intern | Commits in Window | PRs in Window | Active Repos |
 | --- | ---: | ---: | ---: |
-| Omoyakhi Raymond Eshikogie (@Raymond-engr) | 440 | 157 | 13 |
-| Emmanuel Osalotioman Osazuwa (@Osalotioman) | 338 | 55 | 19 |
+| Omoyakhi Raymond Eshikogie (@Raymond-engr) | 421 | 157 | 13 |
+| Emmanuel Osalotioman Osazuwa (@Osalotioman) | 326 | 50 | 19 |
 | Genesis Osasenaga Ighalo (@daves-hub) | 21 | 5 | 2 |
-| Light Ebube (@Lyteking) | 6 | 4 | 2 |
+| Light Ebube (@Lyteking) | 3 | 3 | 2 |
 | Ohenhen Isoken Glory (@Glorie27) | 2 | 3 | 2 |
 | Lucky Egho (@EGHO-LUCKY) | 1 | 2 | 2 |
 | Ameh Isaac Favour (@Isaac-Ameh) | 1 | 1 | 1 |
@@ -21,7 +21,7 @@ Organization: drid-uniben
 ## Detailed Activity (Commits First)
 
 ### Omoyakhi Raymond Eshikogie (@Raymond-engr)
-Total commits: 440
+Total commits: 421
 Total PRs: 157
 
 Commits:
@@ -103,139 +103,6 @@ Commits:
   - [69389a6](https://github.com/drid-uniben/ibr-tetfund-server/commit/69389a6ec834cf2f50c4061ec5f759bc84a29b0d) Merge pull request #5 from drid-uniben/second-call - 2026-07-23
   - [b2ac521](https://github.com/drid-uniben/ibr-tetfund-server/commit/b2ac5211f581cc0df755a248264b0531db843655) changes from first call for submisions/paper - 2026-07-23
   - [c1168b1](https://github.com/drid-uniben/ibr-tetfund-server/commit/c1168b1d37d377d3f6797b1fbc1b71d9a4f88061) Scope refresh cookie to the API host instead of the frontend domain - 2026-07-23
-- drid-con-ticket (68 commits)
-  - [06583b5](https://github.com/drid-uniben/drid-con-ticket/commit/06583b5d4475c9317edc015ce648cbe77ecc8531) Adds attendee search and filtering to dashboard - 2026-01-20
-  - [3d85a05](https://github.com/drid-uniben/drid-con-ticket/commit/3d85a054bc73710af08fb7334508eb385f00ea88) Merge pull request #20 from unibeninterns/feats/manual-check-in-and-other-stuff - 2026-01-20
-  - [11fe1b2](https://github.com/drid-uniben/drid-con-ticket/commit/11fe1b246d48d67edd7fb886cd21226b624d2a38) feat: Implement advanced manual registration and fix agent history - 2026-01-18
-  - [dd5756e](https://github.com/drid-uniben/drid-con-ticket/commit/dd5756e36b4697fda0d918cfc076e39a699a229e) removed the approve button from the pre-conference tab - 2026-01-17
-  - [a93770d](https://github.com/drid-uniben/drid-con-ticket/commit/a93770d940933585d61337faf958d1d2ec2e3edd) Merge pull request #19 from unibeninterns/researcher - 2026-01-16
-  - [ca21e8e](https://github.com/drid-uniben/drid-con-ticket/commit/ca21e8e9a00133507233fb9968079bd9b2eb0558) Adds optional pre-conference ticket flow for Researcher Premium - 2026-01-16
-  - [a4edfdf](https://github.com/drid-uniben/drid-con-ticket/commit/a4edfdf6ef57e55eeb2aab7e4dc406f114cfd365) Added context - 2026-01-15
-  - [34d8f6a](https://github.com/drid-uniben/drid-con-ticket/commit/34d8f6a754bfe07d808afd5e4263ad257787b4bb) Merge pull request #18 from unibeninterns/lecturers - 2026-01-15
-  - [40d6c9a](https://github.com/drid-uniben/drid-con-ticket/commit/40d6c9aa1a891a73ce78ed1253f1a3eec4a01347) Adds referral code support to registration and admin dashboard - 2026-01-15
-  - [c0e74c7](https://github.com/drid-uniben/drid-con-ticket/commit/c0e74c729958dc2bd16ff40de12fbe2ba2ab9450) Merge pull request #17 from unibeninterns/lecturers - 2026-01-14
-  - [3683e17](https://github.com/drid-uniben/drid-con-ticket/commit/3683e1776c184f9b9a3f3a30963832a11ce1b363) Added anouncements to the home page - 2026-01-14
-  - [9a89589](https://github.com/drid-uniben/drid-con-ticket/commit/9a89589ce7cdcd67364cef2feccdcb567b528a06) Merge pull request #16 from unibeninterns/lecturers - 2026-01-06
-  - [cf0e117](https://github.com/drid-uniben/drid-con-ticket/commit/cf0e11732c90fd334bf467a261ccbb5c0d64a15f) update - 2026-01-06
-  - [47a67e8](https://github.com/drid-uniben/drid-con-ticket/commit/47a67e87bbd964b259141f46d20fdcbd1f7380a4) Merge pull request #15 from unibeninterns/lecturers - 2026-01-06
-  - [de3d39d](https://github.com/drid-uniben/drid-con-ticket/commit/de3d39dec09ce917590da239d9fcbc9a27b2263f) UI update - 2026-01-06
-  - [bdf8126](https://github.com/drid-uniben/drid-con-ticket/commit/bdf8126941bc405aa27d84205c0e53df0ba59eb5) Merge pull request #14 from unibeninterns/lecturers - 2026-01-06
-  - [f50b48a](https://github.com/drid-uniben/drid-con-ticket/commit/f50b48a7baf4660b4ce09bb33592d5c2abe3bce3) Made UI updates - 2026-01-06
-  - [a387ae8](https://github.com/drid-uniben/drid-con-ticket/commit/a387ae8eeb57a6ae6a51532f4f6441bd08cbe6b1) Merge pull request #13 from unibeninterns/lecturers - 2026-01-06
-  - [12ff039](https://github.com/drid-uniben/drid-con-ticket/commit/12ff039d91573e8692c756e24207be7574f5be3e) made little UI updates - 2026-01-06
-  - [48a2ebf](https://github.com/drid-uniben/drid-con-ticket/commit/48a2ebf96c340db30e7ae27bae563766cea7a4b3) Merge pull request #12 from unibeninterns/lecturers - 2026-01-06
-  - [797b969](https://github.com/drid-uniben/drid-con-ticket/commit/797b969a4591b55cd8ed5f72ec08f5b49e01811d) Adds Lecturer Premium pass and decline email notification - 2026-01-06
-  - [7aadc43](https://github.com/drid-uniben/drid-con-ticket/commit/7aadc43799d834b95605b96711dbc9fe4b7f7697) Merge pull request #11 from unibeninterns/lecturers - 2026-01-06
-  - [87dc55b](https://github.com/drid-uniben/drid-con-ticket/commit/87dc55b7cdfd0e1966d3514b2c8953390c9d62b3) Adds session-based approval and check-in tracking - 2026-01-06
-  - [66752dd](https://github.com/drid-uniben/drid-con-ticket/commit/66752dda75cbe59e0c02f5c48403346a1ad6fbf2) Added the controller I removed by mistake in the previous commit - 2026-01-05
-  - [343ed20](https://github.com/drid-uniben/drid-con-ticket/commit/343ed20af19bfc31c5f608ee16a3f4de70b22a58) Merge pull request #10 from unibeninterns/lecturers - 2026-01-05
-  - [047f9fb](https://github.com/drid-uniben/drid-con-ticket/commit/047f9fb32aad4c69993ecfa94e34501556683fdd) Add Lecturer Premium ticket with dual-session support - 2026-01-05
-  - [b2bcdcc](https://github.com/drid-uniben/drid-con-ticket/commit/b2bcdccf239791eb5a699bd2894492382fc869a1) Added the contact support email to the successful registration toast message and the added it to the footer of the form registration page too. - 2025-12-18
-  - [4fbadb0](https://github.com/drid-uniben/drid-con-ticket/commit/4fbadb04a7cfd98430182e5e67c48e959043f12d) Merge pull request #9 from unibeninterns/fix/minor-bugs - 2025-12-18
-  - [a37ad5f](https://github.com/drid-uniben/drid-con-ticket/commit/a37ad5f661de42427cef23684f556f0a2e5d6cf5) fixed the timezone formating, making it consistent - 2025-12-10
-  - [09801e9](https://github.com/drid-uniben/drid-con-ticket/commit/09801e97ac25e188437761dee6c5eb3a8aa43cda) fixes - 2025-12-10
-  - [6a10900](https://github.com/drid-uniben/drid-con-ticket/commit/6a109001d7a2d3d1801f5720992ed52343e0b0d1) more update - 2025-12-10
-  - [e91dced](https://github.com/drid-uniben/drid-con-ticket/commit/e91dcedbaca884078a644912c2b02ef9f2198bc2) minor tweak - 2025-12-10
-  - [98dafb1](https://github.com/drid-uniben/drid-con-ticket/commit/98dafb1bcf1d8c10e25d1f0e110175e7e8f628a9) Made a lof changes to the agent dashboard, It remains testing - 2025-12-09
-  - [2c781b7](https://github.com/drid-uniben/drid-con-ticket/commit/2c781b76ef136e75a80d257b186ce1a9363c9278) Made fixes to the agent dashboard - 2025-12-09
-  - [85e51b5](https://github.com/drid-uniben/drid-con-ticket/commit/85e51b5b5db20b8fca86a5a0e98a099568a27156) updates - 2025-12-09
-  - [d6d5a34](https://github.com/drid-uniben/drid-con-ticket/commit/d6d5a34d26ab7a905d91155509686931a2c716e3) I think I fixed all the issues remaining - 2025-12-09
-  - [786c5c5](https://github.com/drid-uniben/drid-con-ticket/commit/786c5c59d40a8ac601edda551c7cd11aca1a776e) I fixed the images not displaying - 2025-12-09
-  - [704ea3d](https://github.com/drid-uniben/drid-con-ticket/commit/704ea3dc5916d99d4bca254ef7a21cd61e9b8b5a) I've completed all planned changes to the agent dashboard, bringing it closer to PRD requirements. For "Scanned By" information, I enhanced handleCameraScan and handleScan error parsing to extract and display the previous agent's name from backend messages when a QR code is already scanned. For "Persistent Scan History," I removed localStorage-based history, including its loading and clearing mechanisms, and implemented a useEffect hook to fetch and display persistent scan history from the backend via scanApi.getScanHistory(). The existing JSX now automatically renders this server-fetched data. I've fully implemented the requested feature. The agent dashboard now displays the scanning agent's name and the  check-in time for already scanned tickets, as per the PRD. This involved updating the ScanResult type, enhancing  error parsing in the scan handlers, and modifying the JSX in client/app/agent/dashboard/page.tsx to show this new information. The backend and API were confirmed to support this. The task is complete. - 2025-12-09
-  - [898a392](https://github.com/drid-uniben/drid-con-ticket/commit/898a392ebd457bb09a1b677203149b485465f2d3) Merge pull request #8 from unibeninterns/test - 2025-12-09
-  - [5c15561](https://github.com/drid-uniben/drid-con-ticket/commit/5c15561724b911c2bc1d7cd72fc59f5b2c0f740f) update... - 2025-12-09
-  - [3285309](https://github.com/drid-uniben/drid-con-ticket/commit/3285309fdba65901f13ce1ccea01bc00871bf7fc) made the feedback visible by disabling the browser default handling - 2025-12-09
-  - [24af2e1](https://github.com/drid-uniben/drid-con-ticket/commit/24af2e1dbdde2a8a7827d4d4516647f37049a44b) added feedback for the required fields - 2025-12-09
-  - [1c107dd](https://github.com/drid-uniben/drid-con-ticket/commit/1c107dd870646a165b0420a7d33a65625f695f6e) Made the payment receipt field required. - 2025-12-09
-  - [2372b69](https://github.com/drid-uniben/drid-con-ticket/commit/2372b691aa4dee22292df2dc0d4b33047a8ecfeb) update - 2025-12-09
-  - [ddf92d3](https://github.com/drid-uniben/drid-con-ticket/commit/ddf92d3aab4bab843adf79e1f4be9fda542250aa) Update - 2025-12-09
-  - [1a2097f](https://github.com/drid-uniben/drid-con-ticket/commit/1a2097fdae705a2182f67d23a04722e86942615d) made an upload files fix - 2025-12-08
-  - [0ca11a1](https://github.com/drid-uniben/drid-con-ticket/commit/0ca11a15180710f2d8ea8f86d95e0060ef353012) update - 2025-12-08
-  - [1aa2d28](https://github.com/drid-uniben/drid-con-ticket/commit/1aa2d2825b4acfa058d78c41869055e00c9ebb34) Fixed the invite user in the frontend admin dashboard - 2025-12-08
-  - [67b76b3](https://github.com/drid-uniben/drid-con-ticket/commit/67b76b386727b57253b04d2aa6108cc719d53a62) updates - 2025-12-08
-  - [46e2140](https://github.com/drid-uniben/drid-con-ticket/commit/46e21406c8c76c4e0134798aaa4d8e739a9ff88a) update in the ratelimit options - 2025-12-08
-  - [a5ef1d4](https://github.com/drid-uniben/drid-con-ticket/commit/a5ef1d429fc3c76410ec5a4ba42d64203d30d5ed) update - 2025-12-08
-  - [907afc6](https://github.com/drid-uniben/drid-con-ticket/commit/907afc6bff5336b29c03d6161af1a6a161088621) Fixed the dashboard approving of payments for registered users - 2025-12-08
-  - [b33ca6c](https://github.com/drid-uniben/drid-con-ticket/commit/b33ca6c3c202f368ed919e826579ddcf400c3582) Made important changes - 2025-12-08
-  - [3c21741](https://github.com/drid-uniben/drid-con-ticket/commit/3c21741bb06376286d4d073e9640038d2d559ed9) making email templates design changes - 2025-12-08
-  - [77e4d9e](https://github.com/drid-uniben/drid-con-ticket/commit/77e4d9e78e235397c3368fab1e3ed586a886a3de) making email templates design changes - 2025-12-08
-  - [d9e948d](https://github.com/drid-uniben/drid-con-ticket/commit/d9e948dabded7e3ce34247de59418a69b25eeb9c) Merge pull request #7 from unibeninterns/qrCode - 2025-12-08
-  - [7ecb7c1](https://github.com/drid-uniben/drid-con-ticket/commit/7ecb7c1a3f4660c20b680633152b4d679b8cf162) Merge pull request #6 from unibeninterns/updates - 2025-12-07
-  - [7a719a0](https://github.com/drid-uniben/drid-con-ticket/commit/7a719a0afd4477264fb51d0d955d05b189868378) Fixed the auth not handling refreshing when access token expires - 2025-12-07
-  - [8a9c7f7](https://github.com/drid-uniben/drid-con-ticket/commit/8a9c7f7ee974ae70780b04838495c1480c70a65a) Updated the routes to only accept images and then configured the upload dir for both dev and prod environments - 2025-12-07
-  - [9ce3ce5](https://github.com/drid-uniben/drid-con-ticket/commit/9ce3ce51e05694c36254de2f2941749f98c3324e) Saving the QR code as an image in the uploads first before sending it since the base 64 encoding wasn't working but I have to test in production first to confirm if the base64 encoding wasn't working before merging this change - 2025-12-06
-  - [3533e20](https://github.com/drid-uniben/drid-con-ticket/commit/3533e206266d8c78d4af9980da0e9527d8e4113a) feat(admin): add endpoint to get all agents - 2025-12-06
-  - [9e6614c](https://github.com/drid-uniben/drid-con-ticket/commit/9e6614cb1cd18be31e5df2bf5554004b2fb134f1) added department field to prd - 2025-12-06
-  - [0ea1b22](https://github.com/drid-uniben/drid-con-ticket/commit/0ea1b225ff35ea4c1f424d269ded9b5fc2fea555) refactor(user): Remove redundant wallet initialization for admin - 2025-12-06
-  - [16e4fd6](https://github.com/drid-uniben/drid-con-ticket/commit/16e4fd62743d41529a70ea4da3852fd1dc373f73) refactor(server): Improve email styling and remove agent routes - 2025-12-05
-  - [554a332](https://github.com/drid-uniben/drid-con-ticket/commit/554a33271e34acb8291f93f47cd6323530ea06e2) feat(tickets): Implement QR code generation and ticketing fields - 2025-12-05
-  - [90a6888](https://github.com/drid-uniben/drid-con-ticket/commit/90a68888c27e4d98332ceb2a58e6047ea3eabeee) Added a well structured PRD document - 2025-12-05
-  - [1d662c9](https://github.com/drid-uniben/drid-con-ticket/commit/1d662c902a665650cf61d0c8a967b936cc440571) Added a well structured PRD document - 2025-12-05
-  - [029a2bb](https://github.com/drid-uniben/drid-con-ticket/commit/029a2bb84060f33b8c191fadb3718c859f96f21a) first commit - 2025-12-05
-- ubjh-client (63 commits)
-  - [115b711](https://github.com/drid-uniben/ubjh-client/commit/115b711af65a6de28c61ca51dfc1d5aa5d951d6a) Merge pull request #26 from drid-uniben/author - 2026-11-07
-  - [c414d2a](https://github.com/drid-uniben/ubjh-client/commit/c414d2a98c17233a22bfbcaec1af6430b8ed408e) fix(auth): prevent circular wait on refresh token failure and ignore transient errors - 2026-11-07
-  - [1165ce9](https://github.com/drid-uniben/ubjh-client/commit/1165ce9b15422a6a2b0d4011de965b329a9c9a5b) Merge pull request #25 from drid-uniben/author - 2026-07-24
-  - [e3407b0](https://github.com/drid-uniben/ubjh-client/commit/e3407b079048250cf2c6bcf393b91060b288834f) feat: add context-aware custom 404 not-found page - 2026-07-24
-  - [6337e08](https://github.com/drid-uniben/ubjh-client/commit/6337e08afff524ff9c0ddab00056f8dfa707323f) Merge pull request #24 from drid-uniben/author - 2026-06-19
-  - [1a4702c](https://github.com/drid-uniben/ubjh-client/commit/1a4702ca9359b1c3e6a2eb1ff982c16e0e79a538) made similar change done to the reviewer assignment to the admin assignment - 2026-06-19
-  - [fc1a04e](https://github.com/drid-uniben/ubjh-client/commit/fc1a04e117b7e2fc1b7b402721573d5f4860d8a5) Merge pull request #22 from drid-uniben/author - 2026-06-19
-  - [8597606](https://github.com/drid-uniben/ubjh-client/commit/859760613d5f06ccb80e6d837b5969d5eb41d54f) Made fixes - 2026-06-19
-  - [d6da269](https://github.com/drid-uniben/ubjh-client/commit/d6da269a1da28f014e70fd9b1cc83363a3cc4076) Merge pull request #20 from drid-uniben/main - 2026-06-19
-  - [3642ee9](https://github.com/drid-uniben/ubjh-client/commit/3642ee9d078c1f34af906c5dc754ae4a678583ee) Merge pull request #19 from drid-uniben/author - 2026-06-19
-  - [e5ef03f](https://github.com/drid-uniben/ubjh-client/commit/e5ef03f47580997fd036bd2f589ce1b32e5cf220) did the author dashboard - 2026-06-19
-  - [77d99a2](https://github.com/drid-uniben/ubjh-client/commit/77d99a25f7500a302202b53db9ed393bb313ca81) Merge pull request #18 from drid-uniben/staging - 2026-05-12
-  - [1fdba19](https://github.com/drid-uniben/ubjh-client/commit/1fdba191eabca69da08aafdbacd88a02ed11a474) Merge pull request #17 from drid-uniben/deadline - 2026-05-12
-  - [db04614](https://github.com/drid-uniben/ubjh-client/commit/db04614c464b50bfecb6e60ee6bd63f766663b76) Restore manuscript submission form and enable submissions - 2026-05-11
-  - [115ff0a](https://github.com/drid-uniben/ubjh-client/commit/115ff0a455f3667625a91231117a102e6c153c83) Disable manuscript submissions and show closure notice - 2026-05-11
-  - [0117a9c](https://github.com/drid-uniben/ubjh-client/commit/0117a9cd18bb031b35a90c07e2a4d253e439eaf4) Merge pull request #16 from drid-uniben/staging - 2026-05-11
-  - [2afe832](https://github.com/drid-uniben/ubjh-client/commit/2afe8326ead68b96abb5be60cd5289d81320ca69) Merge pull request #15 from drid-uniben/staging - 2026-05-11
-  - [ebec8bb](https://github.com/drid-uniben/ubjh-client/commit/ebec8bb8af85456c086009817baf12a75eff7a20) Merge pull request #14 from drid-uniben/remove_deadline - 2026-05-11
-  - [2dbda1b](https://github.com/drid-uniben/ubjh-client/commit/2dbda1b64ae81e628b04022d6d8ffbeda3820ca1) Reopens manuscript submission with new form - 2026-05-11
-  - [10a2d24](https://github.com/drid-uniben/ubjh-client/commit/10a2d24b5e25796e2a790f99b1650f6b6d87f812) Merge pull request #13 from drid-uniben/staging - 2026-05-11
-  - [864bf54](https://github.com/drid-uniben/ubjh-client/commit/864bf5446507b6756336f2583ab2e6bfbb1abda5) Merge pull request #12 from drid-uniben/main - 2026-05-11
-  - [90fd665](https://github.com/drid-uniben/ubjh-client/commit/90fd6650b2dc27b07624f30d44c26d51eca9d0db) Merge pull request #11 from drid-uniben/deadline - 2026-05-11
-  - [d5d41dd](https://github.com/drid-uniben/ubjh-client/commit/d5d41dd898cea3c8d9ff2a73527215e506d0340a) Disable manuscript submissions and show closure notice - 2026-05-11
-  - [f085208](https://github.com/drid-uniben/ubjh-client/commit/f08520863877d4abe0f34a06e54ca3e33a41dc8b) Merge pull request #10 from drid-uniben/staging - 2026-05-10
-  - [05f4011](https://github.com/drid-uniben/ubjh-client/commit/05f4011de24b4e9acf85f6d24c7088610c276b26) Merge pull request #9 from drid-uniben/deadline - 2026-05-10
-  - [a4fe51c](https://github.com/drid-uniben/ubjh-client/commit/a4fe51ca04ddd26833c81370daaea0495696a81d) Disable manuscript submissions and show closure notice - 2026-05-10
-  - [1239c91](https://github.com/drid-uniben/ubjh-client/commit/1239c91e4fe779dcd7166e0c181101b71ffd1a92) Merge pull request #8 from drid-uniben/main - 2026-05-10
-  - [b6f91b5](https://github.com/drid-uniben/ubjh-client/commit/b6f91b516ed10caaef6a6a49c41e17c90958260c) Merge pull request #7 from drid-uniben/staging - 2026-04-11
-  - [6862658](https://github.com/drid-uniben/ubjh-client/commit/686265848a58b5344a82914f62e3cf4d6619bf3c) Merge pull request #6 from drid-uniben/confirm_fix - 2026-04-11
-  - [817da5b](https://github.com/drid-uniben/ubjh-client/commit/817da5bec29a4a33ce34b8759215f39120792682) Fixing the content of the confirmation success page and making the initial review time flexible not defined - 2026-04-11
-  - [e6eeee5](https://github.com/drid-uniben/ubjh-client/commit/e6eeee569c7720271df62a474f791dc1262b21b5) Merge pull request #5 from drid-uniben/main - 2026-04-11
-  - [7e63b6e](https://github.com/drid-uniben/ubjh-client/commit/7e63b6e3335ba5b37bd6e8a5e8473389c5f8656c) Made changes - 2026-04-11
-  - [569fc6c](https://github.com/drid-uniben/ubjh-client/commit/569fc6c20914ce412995e090e815d3135964d43f) Made fixes - 2026-04-11
-  - [61ae211](https://github.com/drid-uniben/ubjh-client/commit/61ae21103d0cd1ebe604016d0e0ca30d519c9810) Merge pull request #4 from drid-uniben/main - 2026-04-11
-  - [7a4e36e](https://github.com/drid-uniben/ubjh-client/commit/7a4e36ebc20595e73aecd7cca1658d32d3232bbc) Making the CoAuthors fields required - 2026-04-11
-  - [c370c93](https://github.com/drid-uniben/ubjh-client/commit/c370c934c4b2f58a44a35a640b09f5b5e6a0626d) feat(publication): increase fetch limits and add search for manual/pending articles - 2026-03-01
-  - [03052e5](https://github.com/drid-uniben/ubjh-client/commit/03052e5f2ee10304c5b5922286f0579578c9375d) fixed the minimum year for creating a volume? - 2026-02-27
-  - [2e4cc44](https://github.com/drid-uniben/ubjh-client/commit/2e4cc44fdb257b13a8e8311d5c96844cfdcff659) Adds manual article management and dual volume cover support - 2026-02-21
-  - [c3a07bf](https://github.com/drid-uniben/ubjh-client/commit/c3a07bfdd1d56ae82136777c56cb9db4dbb2cacb) Used the correct contact emails - 2026-02-16
-  - [f6c3fdf](https://github.com/drid-uniben/ubjh-client/commit/f6c3fdff8a74858da283f722577bfc869d6d28bb) feat: add brand color variables and tailwind theme mappings to globals.css - 2026-02-16
-  - [edecea7](https://github.com/drid-uniben/ubjh-client/commit/edecea7cd9fd15249241497b6db1eb5562047dd3) chore: Comprehensive frontend-backend alignment and production hardening - 2026-02-16
-  - [1a9c667](https://github.com/drid-uniben/ubjh-client/commit/1a9c667be6dde2a7d7d608e259238b9f18b7921d) Adding author dashboard context - 2026-02-13
-  - [3811bf8](https://github.com/drid-uniben/ubjh-client/commit/3811bf84bccba61b74f2790bf5e5c517b4ddc445) adding context - 2026-02-10
-  - [d8cffcd](https://github.com/drid-uniben/ubjh-client/commit/d8cffcdcecf5db215c13daa4e362b0cb761b76d2) made fixes - 2026-02-03
-  - [8bfd4fa](https://github.com/drid-uniben/ubjh-client/commit/8bfd4fa2482ab27dee48044302286f7dbd4239f9) added the override section to the admin dashboard UI - 2026-02-03
-  - [add27b3](https://github.com/drid-uniben/ubjh-client/commit/add27b34192795fd5ae11f5d99f97e6617b62124) Adds pagination and filter persistence for admin manuscripts - 2026-02-03
-  - [86c3b87](https://github.com/drid-uniben/ubjh-client/commit/86c3b873297a56ce364fef2a71a05e696c2c4053) Added the search bar - 2026-02-03
-  - [7597c62](https://github.com/drid-uniben/ubjh-client/commit/7597c625fa17fdff5c6bedd246fbdc05ff255a51) Added Rich text editor - 2026-02-03
-  - [942e9b8](https://github.com/drid-uniben/ubjh-client/commit/942e9b8de674623e9bc14cd6c9b736b022dce283) Added the ISSN for e print - 2026-02-02
-  - [7646176](https://github.com/drid-uniben/ubjh-client/commit/7646176709f52f30429d7bbd5969bfd1b391bf29) update - 2026-01-30
-  - [99a93c1](https://github.com/drid-uniben/ubjh-client/commit/99a93c14ce30ec7269f62fdb78446f694af6a2ff) Adds email campaign attachment support - 2026-01-30
-  - [046f6f0](https://github.com/drid-uniben/ubjh-client/commit/046f6f097a4783f4380e6aabc71b13a05ec1127f) Adds admin email campaign support and API integration - 2026-01-30
-  - [9e3bed3](https://github.com/drid-uniben/ubjh-client/commit/9e3bed3b38fdc2d86d2daf11e9778e7017ca7b13) increased font size if uniben - 2026-01-27
-  - [3a9a41a](https://github.com/drid-uniben/ubjh-client/commit/3a9a41aac9943ef6e63a10d07c892fd7d8305f74) Refines journal branding and header layout - 2026-01-27
-  - [05880bf](https://github.com/drid-uniben/ubjh-client/commit/05880bfa839a6f0d08ab53491d067bb3ff05340b) updated the editorial board in the about page - 2026-01-09
-  - [17ad7cc](https://github.com/drid-uniben/ubjh-client/commit/17ad7cc2cd4f38024594ac46a38fc9ba5d8f1294) update - 2026-01-07
-  - [6efd4a6](https://github.com/drid-uniben/ubjh-client/commit/6efd4a6bacfde759858a2718df617ae023a9478a) librarian UI update - 2026-01-07
-  - [fa31184](https://github.com/drid-uniben/ubjh-client/commit/fa311843a503e890fec25037aef54ecfaa096797) update - 2026-01-07
-  - [d44254a](https://github.com/drid-uniben/ubjh-client/commit/d44254a726b2ec6af4c71ba93efcfd6c45e914a3) update - 2026-01-07
-  - [1613501](https://github.com/drid-uniben/ubjh-client/commit/1613501bae70ed18e583902c545ebaefa3f74c17) Editorial board UI updates - 2026-01-07
-  - [e91c985](https://github.com/drid-uniben/ubjh-client/commit/e91c985812b72b167191c2576c73e4389dd40c6d) Added more articles - 2026-01-07
-  - [1f36069](https://github.com/drid-uniben/ubjh-client/commit/1f3606961a9e45de8bfbbb1dd7e66f11d77fd96a) I added the optional phoneNumber and areaOfSpecialization fields to both the reviewer invitation and acceptance forms. - 2025-12-11
-  - [659adaf](https://github.com/drid-uniben/ubjh-client/commit/659adaf2591b84ca0c4574ca2dcd57b99e90c5bb) fixes - 2025-12-03
 - ibr-tetfund-client (62 commits)
   - [f2269c4](https://github.com/drid-uniben/ibr-tetfund-client/commit/f2269c40b37d5c0987c559bb0845af04ffe8655b) Merge pull request #31 from drid-uniben/second-call - 2026-11-07
   - [baf9511](https://github.com/drid-uniben/ibr-tetfund-client/commit/baf95114dfd5fd560fc39ed0473ec067d96410c3) feat(decisions_2): add final submitted badge and final submission filters - 2026-11-07
@@ -299,7 +166,70 @@ Commits:
   - [bed3aa7](https://github.com/drid-uniben/ibr-tetfund-client/commit/bed3aa7193974cd5273f83c56051760347024174) fix(lint): remove unused variable in staff proposal submit - 2026-07-23
   - [ef87b49](https://github.com/drid-uniben/ibr-tetfund-client/commit/ef87b49942c245960065038b4d183a982bf8100b) Merge pull request #6 from drid-uniben/second-call - 2026-07-23
   - [bdb7e0d](https://github.com/drid-uniben/ibr-tetfund-client/commit/bdb7e0d0a7be21357f3869506c8f8ceda98afcb1) fix: Enable page scroll and re-open TETFund IBR application - 2026-07-23
-- ubjh-server (59 commits)
+- ubjh-client (62 commits)
+  - [115b711](https://github.com/drid-uniben/ubjh-client/commit/115b711af65a6de28c61ca51dfc1d5aa5d951d6a) Merge pull request #26 from drid-uniben/author - 2026-11-07
+  - [c414d2a](https://github.com/drid-uniben/ubjh-client/commit/c414d2a98c17233a22bfbcaec1af6430b8ed408e) fix(auth): prevent circular wait on refresh token failure and ignore transient errors - 2026-11-07
+  - [1165ce9](https://github.com/drid-uniben/ubjh-client/commit/1165ce9b15422a6a2b0d4011de965b329a9c9a5b) Merge pull request #25 from drid-uniben/author - 2026-07-24
+  - [e3407b0](https://github.com/drid-uniben/ubjh-client/commit/e3407b079048250cf2c6bcf393b91060b288834f) feat: add context-aware custom 404 not-found page - 2026-07-24
+  - [6337e08](https://github.com/drid-uniben/ubjh-client/commit/6337e08afff524ff9c0ddab00056f8dfa707323f) Merge pull request #24 from drid-uniben/author - 2026-06-19
+  - [1a4702c](https://github.com/drid-uniben/ubjh-client/commit/1a4702ca9359b1c3e6a2eb1ff982c16e0e79a538) made similar change done to the reviewer assignment to the admin assignment - 2026-06-19
+  - [fc1a04e](https://github.com/drid-uniben/ubjh-client/commit/fc1a04e117b7e2fc1b7b402721573d5f4860d8a5) Merge pull request #22 from drid-uniben/author - 2026-06-19
+  - [8597606](https://github.com/drid-uniben/ubjh-client/commit/859760613d5f06ccb80e6d837b5969d5eb41d54f) Made fixes - 2026-06-19
+  - [d6da269](https://github.com/drid-uniben/ubjh-client/commit/d6da269a1da28f014e70fd9b1cc83363a3cc4076) Merge pull request #20 from drid-uniben/main - 2026-06-19
+  - [3642ee9](https://github.com/drid-uniben/ubjh-client/commit/3642ee9d078c1f34af906c5dc754ae4a678583ee) Merge pull request #19 from drid-uniben/author - 2026-06-19
+  - [e5ef03f](https://github.com/drid-uniben/ubjh-client/commit/e5ef03f47580997fd036bd2f589ce1b32e5cf220) did the author dashboard - 2026-06-19
+  - [77d99a2](https://github.com/drid-uniben/ubjh-client/commit/77d99a25f7500a302202b53db9ed393bb313ca81) Merge pull request #18 from drid-uniben/staging - 2026-05-12
+  - [1fdba19](https://github.com/drid-uniben/ubjh-client/commit/1fdba191eabca69da08aafdbacd88a02ed11a474) Merge pull request #17 from drid-uniben/deadline - 2026-05-12
+  - [db04614](https://github.com/drid-uniben/ubjh-client/commit/db04614c464b50bfecb6e60ee6bd63f766663b76) Restore manuscript submission form and enable submissions - 2026-05-11
+  - [115ff0a](https://github.com/drid-uniben/ubjh-client/commit/115ff0a455f3667625a91231117a102e6c153c83) Disable manuscript submissions and show closure notice - 2026-05-11
+  - [0117a9c](https://github.com/drid-uniben/ubjh-client/commit/0117a9cd18bb031b35a90c07e2a4d253e439eaf4) Merge pull request #16 from drid-uniben/staging - 2026-05-11
+  - [2afe832](https://github.com/drid-uniben/ubjh-client/commit/2afe8326ead68b96abb5be60cd5289d81320ca69) Merge pull request #15 from drid-uniben/staging - 2026-05-11
+  - [ebec8bb](https://github.com/drid-uniben/ubjh-client/commit/ebec8bb8af85456c086009817baf12a75eff7a20) Merge pull request #14 from drid-uniben/remove_deadline - 2026-05-11
+  - [2dbda1b](https://github.com/drid-uniben/ubjh-client/commit/2dbda1b64ae81e628b04022d6d8ffbeda3820ca1) Reopens manuscript submission with new form - 2026-05-11
+  - [10a2d24](https://github.com/drid-uniben/ubjh-client/commit/10a2d24b5e25796e2a790f99b1650f6b6d87f812) Merge pull request #13 from drid-uniben/staging - 2026-05-11
+  - [864bf54](https://github.com/drid-uniben/ubjh-client/commit/864bf5446507b6756336f2583ab2e6bfbb1abda5) Merge pull request #12 from drid-uniben/main - 2026-05-11
+  - [90fd665](https://github.com/drid-uniben/ubjh-client/commit/90fd6650b2dc27b07624f30d44c26d51eca9d0db) Merge pull request #11 from drid-uniben/deadline - 2026-05-11
+  - [d5d41dd](https://github.com/drid-uniben/ubjh-client/commit/d5d41dd898cea3c8d9ff2a73527215e506d0340a) Disable manuscript submissions and show closure notice - 2026-05-11
+  - [f085208](https://github.com/drid-uniben/ubjh-client/commit/f08520863877d4abe0f34a06e54ca3e33a41dc8b) Merge pull request #10 from drid-uniben/staging - 2026-05-10
+  - [05f4011](https://github.com/drid-uniben/ubjh-client/commit/05f4011de24b4e9acf85f6d24c7088610c276b26) Merge pull request #9 from drid-uniben/deadline - 2026-05-10
+  - [a4fe51c](https://github.com/drid-uniben/ubjh-client/commit/a4fe51ca04ddd26833c81370daaea0495696a81d) Disable manuscript submissions and show closure notice - 2026-05-10
+  - [1239c91](https://github.com/drid-uniben/ubjh-client/commit/1239c91e4fe779dcd7166e0c181101b71ffd1a92) Merge pull request #8 from drid-uniben/main - 2026-05-10
+  - [b6f91b5](https://github.com/drid-uniben/ubjh-client/commit/b6f91b516ed10caaef6a6a49c41e17c90958260c) Merge pull request #7 from drid-uniben/staging - 2026-04-11
+  - [6862658](https://github.com/drid-uniben/ubjh-client/commit/686265848a58b5344a82914f62e3cf4d6619bf3c) Merge pull request #6 from drid-uniben/confirm_fix - 2026-04-11
+  - [817da5b](https://github.com/drid-uniben/ubjh-client/commit/817da5bec29a4a33ce34b8759215f39120792682) Fixing the content of the confirmation success page and making the initial review time flexible not defined - 2026-04-11
+  - [e6eeee5](https://github.com/drid-uniben/ubjh-client/commit/e6eeee569c7720271df62a474f791dc1262b21b5) Merge pull request #5 from drid-uniben/main - 2026-04-11
+  - [7e63b6e](https://github.com/drid-uniben/ubjh-client/commit/7e63b6e3335ba5b37bd6e8a5e8473389c5f8656c) Made changes - 2026-04-11
+  - [569fc6c](https://github.com/drid-uniben/ubjh-client/commit/569fc6c20914ce412995e090e815d3135964d43f) Made fixes - 2026-04-11
+  - [61ae211](https://github.com/drid-uniben/ubjh-client/commit/61ae21103d0cd1ebe604016d0e0ca30d519c9810) Merge pull request #4 from drid-uniben/main - 2026-04-11
+  - [7a4e36e](https://github.com/drid-uniben/ubjh-client/commit/7a4e36ebc20595e73aecd7cca1658d32d3232bbc) Making the CoAuthors fields required - 2026-04-11
+  - [c370c93](https://github.com/drid-uniben/ubjh-client/commit/c370c934c4b2f58a44a35a640b09f5b5e6a0626d) feat(publication): increase fetch limits and add search for manual/pending articles - 2026-03-01
+  - [03052e5](https://github.com/drid-uniben/ubjh-client/commit/03052e5f2ee10304c5b5922286f0579578c9375d) fixed the minimum year for creating a volume? - 2026-02-27
+  - [2e4cc44](https://github.com/drid-uniben/ubjh-client/commit/2e4cc44fdb257b13a8e8311d5c96844cfdcff659) Adds manual article management and dual volume cover support - 2026-02-21
+  - [c3a07bf](https://github.com/drid-uniben/ubjh-client/commit/c3a07bfdd1d56ae82136777c56cb9db4dbb2cacb) Used the correct contact emails - 2026-02-16
+  - [f6c3fdf](https://github.com/drid-uniben/ubjh-client/commit/f6c3fdff8a74858da283f722577bfc869d6d28bb) feat: add brand color variables and tailwind theme mappings to globals.css - 2026-02-16
+  - [edecea7](https://github.com/drid-uniben/ubjh-client/commit/edecea7cd9fd15249241497b6db1eb5562047dd3) chore: Comprehensive frontend-backend alignment and production hardening - 2026-02-16
+  - [1a9c667](https://github.com/drid-uniben/ubjh-client/commit/1a9c667be6dde2a7d7d608e259238b9f18b7921d) Adding author dashboard context - 2026-02-13
+  - [3811bf8](https://github.com/drid-uniben/ubjh-client/commit/3811bf84bccba61b74f2790bf5e5c517b4ddc445) adding context - 2026-02-10
+  - [d8cffcd](https://github.com/drid-uniben/ubjh-client/commit/d8cffcdcecf5db215c13daa4e362b0cb761b76d2) made fixes - 2026-02-03
+  - [8bfd4fa](https://github.com/drid-uniben/ubjh-client/commit/8bfd4fa2482ab27dee48044302286f7dbd4239f9) added the override section to the admin dashboard UI - 2026-02-03
+  - [add27b3](https://github.com/drid-uniben/ubjh-client/commit/add27b34192795fd5ae11f5d99f97e6617b62124) Adds pagination and filter persistence for admin manuscripts - 2026-02-03
+  - [86c3b87](https://github.com/drid-uniben/ubjh-client/commit/86c3b873297a56ce364fef2a71a05e696c2c4053) Added the search bar - 2026-02-03
+  - [7597c62](https://github.com/drid-uniben/ubjh-client/commit/7597c625fa17fdff5c6bedd246fbdc05ff255a51) Added Rich text editor - 2026-02-03
+  - [942e9b8](https://github.com/drid-uniben/ubjh-client/commit/942e9b8de674623e9bc14cd6c9b736b022dce283) Added the ISSN for e print - 2026-02-02
+  - [7646176](https://github.com/drid-uniben/ubjh-client/commit/7646176709f52f30429d7bbd5969bfd1b391bf29) update - 2026-01-30
+  - [99a93c1](https://github.com/drid-uniben/ubjh-client/commit/99a93c14ce30ec7269f62fdb78446f694af6a2ff) Adds email campaign attachment support - 2026-01-30
+  - [046f6f0](https://github.com/drid-uniben/ubjh-client/commit/046f6f097a4783f4380e6aabc71b13a05ec1127f) Adds admin email campaign support and API integration - 2026-01-30
+  - [9e3bed3](https://github.com/drid-uniben/ubjh-client/commit/9e3bed3b38fdc2d86d2daf11e9778e7017ca7b13) increased font size if uniben - 2026-01-27
+  - [3a9a41a](https://github.com/drid-uniben/ubjh-client/commit/3a9a41aac9943ef6e63a10d07c892fd7d8305f74) Refines journal branding and header layout - 2026-01-27
+  - [05880bf](https://github.com/drid-uniben/ubjh-client/commit/05880bfa839a6f0d08ab53491d067bb3ff05340b) updated the editorial board in the about page - 2026-01-09
+  - [17ad7cc](https://github.com/drid-uniben/ubjh-client/commit/17ad7cc2cd4f38024594ac46a38fc9ba5d8f1294) update - 2026-01-07
+  - [6efd4a6](https://github.com/drid-uniben/ubjh-client/commit/6efd4a6bacfde759858a2718df617ae023a9478a) librarian UI update - 2026-01-07
+  - [fa31184](https://github.com/drid-uniben/ubjh-client/commit/fa311843a503e890fec25037aef54ecfaa096797) update - 2026-01-07
+  - [d44254a](https://github.com/drid-uniben/ubjh-client/commit/d44254a726b2ec6af4c71ba93efcfd6c45e914a3) update - 2026-01-07
+  - [1613501](https://github.com/drid-uniben/ubjh-client/commit/1613501bae70ed18e583902c545ebaefa3f74c17) Editorial board UI updates - 2026-01-07
+  - [e91c985](https://github.com/drid-uniben/ubjh-client/commit/e91c985812b72b167191c2576c73e4389dd40c6d) Added more articles - 2026-01-07
+  - [1f36069](https://github.com/drid-uniben/ubjh-client/commit/1f3606961a9e45de8bfbbb1dd7e66f11d77fd96a) I added the optional phoneNumber and areaOfSpecialization fields to both the reviewer invitation and acceptance forms. - 2025-12-11
+- ubjh-server (57 commits)
   - [82c2c0c](https://github.com/drid-uniben/ubjh-server/commit/82c2c0cd96222e9457305dca96f6cdacb8078614) Merge pull request #21 from drid-uniben/author - 2026-11-07
   - [6de967b](https://github.com/drid-uniben/ubjh-server/commit/6de967b58d2fb868e375ac63449d04a2c727cb34) fix(auth): return 429 for rate limit, separate login/refresh buckets, and add refresh token rotation grace window - 2026-11-07
   - [d5840a3](https://github.com/drid-uniben/ubjh-server/commit/d5840a3de6f02c2d57d606ce32bf5d4c22ad603b) Merge pull request #19 from drid-uniben/author - 2026-07-23
@@ -357,9 +287,64 @@ Commits:
   - [1805e45](https://github.com/drid-uniben/ubjh-server/commit/1805e452183e4a43f6bab06cf5dbb2d8642af9dc) made a fix with the edit manuscript upload logic for prod - 2025-12-18
   - [04bca06](https://github.com/drid-uniben/ubjh-server/commit/04bca0614f1845144486fe50ae1c8154e10db528) fixed build errors - 2025-12-12
   - [dc5709e](https://github.com/drid-uniben/ubjh-server/commit/dc5709e8b37ddcfcb3451749a4ab394654ae458f) I updated reviewer.routes.ts for completeProfileSchema with optional phoneNumber and areaOfSpecialization. In reviewer.controller.ts, I ensured inviteReviewer remained original, and modified completeReviewerProfile, getInvitations, getAllReviewers, getReviewerById, and getReviewerDashboard to include the new fields. I also added phoneNumber and areaOfSpecialization to IUser and UserSchema in user.model.ts. For reAssignReviewer.controller.ts, I updated getExistingReviewers to select these fields and getEligibleReviewersForRevised to include them in EligibleReviewer objects and ensuring assignReview.controller.ts's assignReviewer and getEligibleReviewersForManuscript properly include them. - 2025-12-11
-  - [e5df93d](https://github.com/drid-uniben/ubjh-server/commit/e5df93d17eab6b9fa9b69fa7f16244568b042c12) feat(manuscripts): Implement manuscript archiving and unarchiving - 2025-12-04
-  - [3e8987f](https://github.com/drid-uniben/ubjh-server/commit/3e8987f173dc72bf3ea02de711f88737f281112a) made a fix for the asking for author privilege even when it's an admin route endpoint - 2025-12-03
-- ubjsti-client (53 commits)
+- drid-con-ticket (56 commits)
+  - [06583b5](https://github.com/drid-uniben/drid-con-ticket/commit/06583b5d4475c9317edc015ce648cbe77ecc8531) Adds attendee search and filtering to dashboard - 2026-01-20
+  - [3d85a05](https://github.com/drid-uniben/drid-con-ticket/commit/3d85a054bc73710af08fb7334508eb385f00ea88) Merge pull request #20 from unibeninterns/feats/manual-check-in-and-other-stuff - 2026-01-20
+  - [11fe1b2](https://github.com/drid-uniben/drid-con-ticket/commit/11fe1b246d48d67edd7fb886cd21226b624d2a38) feat: Implement advanced manual registration and fix agent history - 2026-01-18
+  - [dd5756e](https://github.com/drid-uniben/drid-con-ticket/commit/dd5756e36b4697fda0d918cfc076e39a699a229e) removed the approve button from the pre-conference tab - 2026-01-17
+  - [a93770d](https://github.com/drid-uniben/drid-con-ticket/commit/a93770d940933585d61337faf958d1d2ec2e3edd) Merge pull request #19 from unibeninterns/researcher - 2026-01-16
+  - [ca21e8e](https://github.com/drid-uniben/drid-con-ticket/commit/ca21e8e9a00133507233fb9968079bd9b2eb0558) Adds optional pre-conference ticket flow for Researcher Premium - 2026-01-16
+  - [a4edfdf](https://github.com/drid-uniben/drid-con-ticket/commit/a4edfdf6ef57e55eeb2aab7e4dc406f114cfd365) Added context - 2026-01-15
+  - [34d8f6a](https://github.com/drid-uniben/drid-con-ticket/commit/34d8f6a754bfe07d808afd5e4263ad257787b4bb) Merge pull request #18 from unibeninterns/lecturers - 2026-01-15
+  - [40d6c9a](https://github.com/drid-uniben/drid-con-ticket/commit/40d6c9aa1a891a73ce78ed1253f1a3eec4a01347) Adds referral code support to registration and admin dashboard - 2026-01-15
+  - [c0e74c7](https://github.com/drid-uniben/drid-con-ticket/commit/c0e74c729958dc2bd16ff40de12fbe2ba2ab9450) Merge pull request #17 from unibeninterns/lecturers - 2026-01-14
+  - [3683e17](https://github.com/drid-uniben/drid-con-ticket/commit/3683e1776c184f9b9a3f3a30963832a11ce1b363) Added anouncements to the home page - 2026-01-14
+  - [9a89589](https://github.com/drid-uniben/drid-con-ticket/commit/9a89589ce7cdcd67364cef2feccdcb567b528a06) Merge pull request #16 from unibeninterns/lecturers - 2026-01-06
+  - [cf0e117](https://github.com/drid-uniben/drid-con-ticket/commit/cf0e11732c90fd334bf467a261ccbb5c0d64a15f) update - 2026-01-06
+  - [47a67e8](https://github.com/drid-uniben/drid-con-ticket/commit/47a67e87bbd964b259141f46d20fdcbd1f7380a4) Merge pull request #15 from unibeninterns/lecturers - 2026-01-06
+  - [de3d39d](https://github.com/drid-uniben/drid-con-ticket/commit/de3d39dec09ce917590da239d9fcbc9a27b2263f) UI update - 2026-01-06
+  - [bdf8126](https://github.com/drid-uniben/drid-con-ticket/commit/bdf8126941bc405aa27d84205c0e53df0ba59eb5) Merge pull request #14 from unibeninterns/lecturers - 2026-01-06
+  - [f50b48a](https://github.com/drid-uniben/drid-con-ticket/commit/f50b48a7baf4660b4ce09bb33592d5c2abe3bce3) Made UI updates - 2026-01-06
+  - [a387ae8](https://github.com/drid-uniben/drid-con-ticket/commit/a387ae8eeb57a6ae6a51532f4f6441bd08cbe6b1) Merge pull request #13 from unibeninterns/lecturers - 2026-01-06
+  - [12ff039](https://github.com/drid-uniben/drid-con-ticket/commit/12ff039d91573e8692c756e24207be7574f5be3e) made little UI updates - 2026-01-06
+  - [48a2ebf](https://github.com/drid-uniben/drid-con-ticket/commit/48a2ebf96c340db30e7ae27bae563766cea7a4b3) Merge pull request #12 from unibeninterns/lecturers - 2026-01-06
+  - [797b969](https://github.com/drid-uniben/drid-con-ticket/commit/797b969a4591b55cd8ed5f72ec08f5b49e01811d) Adds Lecturer Premium pass and decline email notification - 2026-01-06
+  - [7aadc43](https://github.com/drid-uniben/drid-con-ticket/commit/7aadc43799d834b95605b96711dbc9fe4b7f7697) Merge pull request #11 from unibeninterns/lecturers - 2026-01-06
+  - [87dc55b](https://github.com/drid-uniben/drid-con-ticket/commit/87dc55b7cdfd0e1966d3514b2c8953390c9d62b3) Adds session-based approval and check-in tracking - 2026-01-06
+  - [66752dd](https://github.com/drid-uniben/drid-con-ticket/commit/66752dda75cbe59e0c02f5c48403346a1ad6fbf2) Added the controller I removed by mistake in the previous commit - 2026-01-05
+  - [343ed20](https://github.com/drid-uniben/drid-con-ticket/commit/343ed20af19bfc31c5f608ee16a3f4de70b22a58) Merge pull request #10 from unibeninterns/lecturers - 2026-01-05
+  - [047f9fb](https://github.com/drid-uniben/drid-con-ticket/commit/047f9fb32aad4c69993ecfa94e34501556683fdd) Add Lecturer Premium ticket with dual-session support - 2026-01-05
+  - [b2bcdcc](https://github.com/drid-uniben/drid-con-ticket/commit/b2bcdccf239791eb5a699bd2894492382fc869a1) Added the contact support email to the successful registration toast message and the added it to the footer of the form registration page too. - 2025-12-18
+  - [4fbadb0](https://github.com/drid-uniben/drid-con-ticket/commit/4fbadb04a7cfd98430182e5e67c48e959043f12d) Merge pull request #9 from unibeninterns/fix/minor-bugs - 2025-12-18
+  - [a37ad5f](https://github.com/drid-uniben/drid-con-ticket/commit/a37ad5f661de42427cef23684f556f0a2e5d6cf5) fixed the timezone formating, making it consistent - 2025-12-10
+  - [09801e9](https://github.com/drid-uniben/drid-con-ticket/commit/09801e97ac25e188437761dee6c5eb3a8aa43cda) fixes - 2025-12-10
+  - [6a10900](https://github.com/drid-uniben/drid-con-ticket/commit/6a109001d7a2d3d1801f5720992ed52343e0b0d1) more update - 2025-12-10
+  - [e91dced](https://github.com/drid-uniben/drid-con-ticket/commit/e91dcedbaca884078a644912c2b02ef9f2198bc2) minor tweak - 2025-12-10
+  - [98dafb1](https://github.com/drid-uniben/drid-con-ticket/commit/98dafb1bcf1d8c10e25d1f0e110175e7e8f628a9) Made a lof changes to the agent dashboard, It remains testing - 2025-12-09
+  - [2c781b7](https://github.com/drid-uniben/drid-con-ticket/commit/2c781b76ef136e75a80d257b186ce1a9363c9278) Made fixes to the agent dashboard - 2025-12-09
+  - [85e51b5](https://github.com/drid-uniben/drid-con-ticket/commit/85e51b5b5db20b8fca86a5a0e98a099568a27156) updates - 2025-12-09
+  - [d6d5a34](https://github.com/drid-uniben/drid-con-ticket/commit/d6d5a34d26ab7a905d91155509686931a2c716e3) I think I fixed all the issues remaining - 2025-12-09
+  - [786c5c5](https://github.com/drid-uniben/drid-con-ticket/commit/786c5c59d40a8ac601edda551c7cd11aca1a776e) I fixed the images not displaying - 2025-12-09
+  - [704ea3d](https://github.com/drid-uniben/drid-con-ticket/commit/704ea3dc5916d99d4bca254ef7a21cd61e9b8b5a) I've completed all planned changes to the agent dashboard, bringing it closer to PRD requirements. For "Scanned By" information, I enhanced handleCameraScan and handleScan error parsing to extract and display the previous agent's name from backend messages when a QR code is already scanned. For "Persistent Scan History," I removed localStorage-based history, including its loading and clearing mechanisms, and implemented a useEffect hook to fetch and display persistent scan history from the backend via scanApi.getScanHistory(). The existing JSX now automatically renders this server-fetched data. I've fully implemented the requested feature. The agent dashboard now displays the scanning agent's name and the  check-in time for already scanned tickets, as per the PRD. This involved updating the ScanResult type, enhancing  error parsing in the scan handlers, and modifying the JSX in client/app/agent/dashboard/page.tsx to show this new information. The backend and API were confirmed to support this. The task is complete. - 2025-12-09
+  - [898a392](https://github.com/drid-uniben/drid-con-ticket/commit/898a392ebd457bb09a1b677203149b485465f2d3) Merge pull request #8 from unibeninterns/test - 2025-12-09
+  - [5c15561](https://github.com/drid-uniben/drid-con-ticket/commit/5c15561724b911c2bc1d7cd72fc59f5b2c0f740f) update... - 2025-12-09
+  - [3285309](https://github.com/drid-uniben/drid-con-ticket/commit/3285309fdba65901f13ce1ccea01bc00871bf7fc) made the feedback visible by disabling the browser default handling - 2025-12-09
+  - [24af2e1](https://github.com/drid-uniben/drid-con-ticket/commit/24af2e1dbdde2a8a7827d4d4516647f37049a44b) added feedback for the required fields - 2025-12-09
+  - [1c107dd](https://github.com/drid-uniben/drid-con-ticket/commit/1c107dd870646a165b0420a7d33a65625f695f6e) Made the payment receipt field required. - 2025-12-09
+  - [2372b69](https://github.com/drid-uniben/drid-con-ticket/commit/2372b691aa4dee22292df2dc0d4b33047a8ecfeb) update - 2025-12-09
+  - [ddf92d3](https://github.com/drid-uniben/drid-con-ticket/commit/ddf92d3aab4bab843adf79e1f4be9fda542250aa) Update - 2025-12-09
+  - [1a2097f](https://github.com/drid-uniben/drid-con-ticket/commit/1a2097fdae705a2182f67d23a04722e86942615d) made an upload files fix - 2025-12-08
+  - [0ca11a1](https://github.com/drid-uniben/drid-con-ticket/commit/0ca11a15180710f2d8ea8f86d95e0060ef353012) update - 2025-12-08
+  - [1aa2d28](https://github.com/drid-uniben/drid-con-ticket/commit/1aa2d2825b4acfa058d78c41869055e00c9ebb34) Fixed the invite user in the frontend admin dashboard - 2025-12-08
+  - [67b76b3](https://github.com/drid-uniben/drid-con-ticket/commit/67b76b386727b57253b04d2aa6108cc719d53a62) updates - 2025-12-08
+  - [46e2140](https://github.com/drid-uniben/drid-con-ticket/commit/46e21406c8c76c4e0134798aaa4d8e739a9ff88a) update in the ratelimit options - 2025-12-08
+  - [a5ef1d4](https://github.com/drid-uniben/drid-con-ticket/commit/a5ef1d429fc3c76410ec5a4ba42d64203d30d5ed) update - 2025-12-08
+  - [907afc6](https://github.com/drid-uniben/drid-con-ticket/commit/907afc6bff5336b29c03d6161af1a6a161088621) Fixed the dashboard approving of payments for registered users - 2025-12-08
+  - [b33ca6c](https://github.com/drid-uniben/drid-con-ticket/commit/b33ca6c3c202f368ed919e826579ddcf400c3582) Made important changes - 2025-12-08
+  - [3c21741](https://github.com/drid-uniben/drid-con-ticket/commit/3c21741bb06376286d4d073e9640038d2d559ed9) making email templates design changes - 2025-12-08
+  - [77e4d9e](https://github.com/drid-uniben/drid-con-ticket/commit/77e4d9e78e235397c3368fab1e3ed586a886a3de) making email templates design changes - 2025-12-08
+  - [d9e948d](https://github.com/drid-uniben/drid-con-ticket/commit/d9e948dabded7e3ce34247de59418a69b25eeb9c) Merge pull request #7 from unibeninterns/qrCode - 2025-12-08
+- ubjsti-client (51 commits)
   - [21c2b79](https://github.com/drid-uniben/ubjsti-client/commit/21c2b799d2fcc09cec365f549f28dc3f5089fb50) Merge pull request #23 from drid-uniben/deadline - 2026-11-07
   - [0e5187e](https://github.com/drid-uniben/ubjsti-client/commit/0e5187e3dfe6fbe741ccee2616f9838a97c100e3) fix(auth): prevent circular wait on refresh token failure and ignore transient errors - 2026-11-07
   - [9b8b831](https://github.com/drid-uniben/ubjsti-client/commit/9b8b8312553dd354168aa353be49b84736b5b10c) Merge pull request #22 from drid-uniben/deadline - 2026-07-24
@@ -411,9 +396,7 @@ Commits:
   - [7e231e2](https://github.com/drid-uniben/ubjsti-client/commit/7e231e2f423e09058ea5a3b3d589f4862800fb6d) I changed the color on major places from maroon to dark blue - 2025-12-15
   - [eb5ee08](https://github.com/drid-uniben/ubjsti-client/commit/eb5ee08233590b355a01f1a5ee756f2ffea6e90e) I changed the color on major places from maroon to dark blue and updated the font - 2025-12-13
   - [c556500](https://github.com/drid-uniben/ubjsti-client/commit/c556500103f004409dd839e5d1253d9ca9d2c826) I added the optional phoneNumber and areaOfSpecialization fields to both the reviewer invitation and acceptance forms. - 2025-12-13
-  - [e6f37ad](https://github.com/drid-uniben/ubjsti-client/commit/e6f37ad55545b386244395d36bc3519371829595) feat(admin): Categorize eligible reviewers into first and second choice - 2025-12-03
-  - [0fbf7c9](https://github.com/drid-uniben/ubjsti-client/commit/0fbf7c9fa4fd8b7205609dd1106bbbe02604fffa) Update - 2025-12-02
-- ubjsti-server (29 commits)
+- ubjsti-server (27 commits)
   - [62f1b6f](https://github.com/drid-uniben/ubjsti-server/commit/62f1b6f3c070b8a4e48ab9304286d5f1646fbe03) Merge pull request #19 from drid-uniben/author - 2026-11-07
   - [8b24909](https://github.com/drid-uniben/ubjsti-server/commit/8b249097bbf93a9618de382a051e651d98c5cacf) fix(auth): return 429 for rate limit, separate login/refresh buckets, and add refresh token rotation grace window - 2026-11-07
   - [7109611](https://github.com/drid-uniben/ubjsti-server/commit/7109611c0828f2d682e7ab71dd54ef9a7a844df4) Merge pull request #17 from drid-uniben/author - 2026-07-23
@@ -441,8 +424,6 @@ Commits:
   - [6c64530](https://github.com/drid-uniben/ubjsti-server/commit/6c645309ce7156cd3815bc02faefd0b4bf7d0942) Adds dynamic email campaign support with attachments - 2026-02-04
   - [9ad7ecc](https://github.com/drid-uniben/ubjsti-server/commit/9ad7ecce0d0fb4ff70d71190a42856448010c3fd) made a fix with the edit manuscript upload logic for prod - 2025-12-18
   - [5fdb682](https://github.com/drid-uniben/ubjsti-server/commit/5fdb682858f73b83caffb6798b667cf5a23c679a) I updated reviewer.routes.ts for completeProfileSchema with optional phoneNumber and areaOfSpecialization. In reviewer.controller.ts, I ensured inviteReviewer remained original, and modified completeReviewerProfile, getInvitations, getAllReviewers, getReviewerById, and getReviewerDashboard to include the new fields. I also added phoneNumber and areaOfSpecialization to IUser and UserSchema in user.model.ts. For reAssignReviewer.controller.ts, I updated getExistingReviewers to select these fields and getEligibleReviewersForRevised to include them in EligibleReviewer objects and ensuring assignReview.controller.ts's assignReviewer and getEligibleReviewersForManuscript properly include them. - 2025-12-12
-  - [2f52d22](https://github.com/drid-uniben/ubjsti-server/commit/2f52d22da44550bb3488501bdb06dd396e63cd27) feat(manuscripts): Implement manuscript archiving and unarchiving - 2025-12-04
-  - [82cb7d7](https://github.com/drid-uniben/ubjsti-server/commit/82cb7d7b81a25f200cacb76f37d46229f2440acf) feat(reviews): Fallback to manual assignment if auto-assign fails - 2025-12-03
 - drid-uniben.org (11 commits)
   - [00082b1](https://github.com/drid-uniben/drid-uniben.org/commit/00082b1566eee0fb3fbc9c72500e9d32571e904d) Merge pull request #8 from drid-uniben/design - 2026-07-24
   - [b54b8f5](https://github.com/drid-uniben/drid-uniben.org/commit/b54b8f50cc32e06b7012472a00c89b1143906e4c) feat: add DRID contact email to site footer - 2026-07-24
@@ -650,8 +631,8 @@ PRs:
   - [#3](https://github.com/drid-uniben/research-diploma-client/pull/3) Revamps registration flow with waitlist forms and UI tweaks - merged, updated 2026-01-23
 
 ### Emmanuel Osalotioman Osazuwa (@Osalotioman)
-Total commits: 338
-Total PRs: 55
+Total commits: 326
+Total PRs: 50
 
 Commits:
 - drid-intern (92 commits)
@@ -747,7 +728,8 @@ Commits:
   - [1640501](https://github.com/drid-uniben/drid-intern/commit/1640501d44804536051e60646ad8b86329cdefcb) init: Scaffold backend - 2026-02-20
   - [7d5c6b2](https://github.com/drid-uniben/drid-intern/commit/7d5c6b23b8ce6456ada864513495ff1919e8f53b) ci: CI workflow to build and lint frontend/backend - 2026-02-20
   - [bb8089d](https://github.com/drid-uniben/drid-intern/commit/bb8089d85b5bc36e7f4750695ecb22f810b7487f) init: Scaffold frontend - 2026-02-20
-- org-structure (81 commits)
+- org-structure (82 commits)
+  - [c4346b3](https://github.com/drid-uniben/org-structure/commit/c4346b3dd84a669a33c33eae8f00631c9538a7ef) chore(report): update weekly intern progress - 2026-11-30
   - [23bf663](https://github.com/drid-uniben/org-structure/commit/23bf663ee05e00c7c9ef4f00b744b6e733b3d2f2) chore(report): update weekly intern progress - 2026-11-23
   - [e427d1b](https://github.com/drid-uniben/org-structure/commit/e427d1be4546b15d7c8a4664601e6e150e40b225) chore(report): update weekly intern progress - 2026-11-16
   - [8aa01b1](https://github.com/drid-uniben/org-structure/commit/8aa01b13f962a969eb8a1a60d8aae79cbfe3318e) chore(report): update weekly intern progress - 2026-11-09
@@ -829,40 +811,6 @@ Commits:
   - [4170ed7](https://github.com/drid-uniben/org-structure/commit/4170ed7c7c239ffc9abbbd2c099881b2fcf86075) chore: Add file extension. - 2026-02-05
   - [eb42c3b](https://github.com/drid-uniben/org-structure/commit/eb42c3b8500123f043f98420ef4ef893219a9bc9) feat: Update README and add track-repo-rename documentation for repo restructuring - 2026-02-05
   - [6a58b64](https://github.com/drid-uniben/org-structure/commit/6a58b64e8a57e04767a3d62c85d9068d1d358536) Initial commit - 2026-02-05
-- drid-con-ticket (33 commits)
-  - [9e90cf2](https://github.com/drid-uniben/drid-con-ticket/commit/9e90cf2eba8daa6a12be5c16312b59c7efa3d241) chore: Add security policy - 2026-02-16
-  - [fc709a2](https://github.com/drid-uniben/drid-con-ticket/commit/fc709a25d459ad6a227a1cd4224e770dd2a1846f) chore: Delete no longer useful doc files since new contribution flow will be its successor - 2026-02-16
-  - [b1f954c](https://github.com/drid-uniben/drid-con-ticket/commit/b1f954cad3b88eebabea77e674e56072af3be907) chore: Update claim issue workflow with dev link to contributing.md - 2026-02-16
-  - [ea6c267](https://github.com/drid-uniben/drid-con-ticket/commit/ea6c267e699038c08f48197dbe590d9cf0a8acb7) chore: Allow blank issues - 2026-02-16
-  - [40fa8ee](https://github.com/drid-uniben/drid-con-ticket/commit/40fa8eefd09e9465c8c282f67c7304942e39df94) chore: Delete git file, not sure what it was supposed to be doing? - 2026-02-16
-  - [a88ecdf](https://github.com/drid-uniben/drid-con-ticket/commit/a88ecdf907afac57d21e551a98e7214512dcd39c) feat: Add GitHub Actions workflows for issue management and PR handling (#23) - 2026-02-16
-  - [79b65bb](https://github.com/drid-uniben/drid-con-ticket/commit/79b65bb6554e4976da3f2d30957bbe1b53795a7b) chore: Add Contributor Covenant Code of Conduct - 2026-02-16
-  - [3e49636](https://github.com/drid-uniben/drid-con-ticket/commit/3e49636304212fd522f4129cbc1b6261b9b06b63) Merge pull request #21 from drid-uniben/feats/manual-check-in-and-other-stuff - 2026-02-13
-  - [7bac17a](https://github.com/drid-uniben/drid-con-ticket/commit/7bac17a75cff3ac1a543855b523f50cc327cfbc3) fix: Fix build/lint errors - 2026-01-20
-  - [3193f2a](https://github.com/drid-uniben/drid-con-ticket/commit/3193f2a75fed968695917b164433c74ccf803957) fix: Cliet lint and build error - 2026-01-19
-  - [ba1c1ee](https://github.com/drid-uniben/drid-con-ticket/commit/ba1c1ee0ffebf0428595958405ac0828e70a2705) chore: Updates - 2026-01-19
-  - [a657b68](https://github.com/drid-uniben/drid-con-ticket/commit/a657b68d8f066ac2165c93ce755c25b398ba93ff) feat: Enhance receipt handling in admin dashboard with loading state and error management - 2025-12-17
-  - [0ab1ad2](https://github.com/drid-uniben/drid-con-ticket/commit/0ab1ad26d8542c5136bf2dd8bd81de0dc3c19c5e) feat: Change checkedIn property to checkInStatus in Attendee type and update display logic in admin dashboard - 2025-12-17
-  - [34d3d57](https://github.com/drid-uniben/drid-con-ticket/commit/34d3d57c5fe7537300042d960d02c73516873402) feat: Add ticketsent property to attendee and update on registration approval - 2025-12-17
-  - [05f165c](https://github.com/drid-uniben/drid-con-ticket/commit/05f165c02df0f436117a4a2328f38226acb55105) feat: Update admin dashboard to center align 'Checked In' status and improve display of check-in status icons - 2025-12-17
-  - [ea95340](https://github.com/drid-uniben/drid-con-ticket/commit/ea95340ee5b6988ba47b7781e1c750c46726badc) feat: Implement confirm dialog for attendee approval and decline actions in admin dashboard - 2025-12-17
-  - [1f3a359](https://github.com/drid-uniben/drid-con-ticket/commit/1f3a3591a91804263b1aaea30b3ae29f2539b501) feat: Enhance admin dashboard data fetching and update API method for dashboard data retrieval - 2025-12-17
-  - [7b0971a](https://github.com/drid-uniben/drid-con-ticket/commit/7b0971aff42398d97acd7be37f6979b23cbfb1e4) feat: Add designation to manual registration form, and make field compulsory. Also make secure status for nodemail transport automatically generated - 2025-12-17
-  - [dfa41da](https://github.com/drid-uniben/drid-con-ticket/commit/dfa41dac111319d33895f5e82496b229ed85a8e2) chore: Ignore uploads folder - 2025-12-17
-  - [615afb1](https://github.com/drid-uniben/drid-con-ticket/commit/615afb1c4c23ccb57d9780dcb1696874a2017f77) fix: Update package name to dridcon-backend and improve token expiration calculations - 2025-12-17
-  - [025ddf8](https://github.com/drid-uniben/drid-con-ticket/commit/025ddf87e69cfc33f6fe2b10342681257fd78075) feat: Mark user roles and flows as implemented in the Product Requirements Document - 2025-12-06
-  - [2e485c6](https://github.com/drid-uniben/drid-con-ticket/commit/2e485c66a521f876666708681bcb6c98d6047bb3) merge: pull request #5 from unibeninterns/feat1/remove-login-for-attendees - 2025-12-06
-  - [85a3216](https://github.com/drid-uniben/drid-con-ticket/commit/85a321619399084acfd75299aabdb5ecf868dd1a) feat: Remove password fields from registration forms as per updated specifications - 2025-12-06
-  - [39d36d3](https://github.com/drid-uniben/drid-con-ticket/commit/39d36d3e872d420b5f8e7632d81ea8c62e1f1985) merge: pull request #4 from unibeninterns/feat1/upgrade1 - 2025-12-06
-  - [2f9a07d](https://github.com/drid-uniben/drid-con-ticket/commit/2f9a07def45f6a1116cf3d84ccf2276aeceef389) feat: Registration form works. - 2025-12-06
-  - [5dfce13](https://github.com/drid-uniben/drid-con-ticket/commit/5dfce1350598f884ae6bf6528b80ebcc72241561) feat: Finish updates time to test. - 2025-12-06
-  - [ed815c6](https://github.com/drid-uniben/drid-con-ticket/commit/ed815c648f7c0d68d6ba54c0ac23155f94469c63) Merge pull request #3 from unibeninterns/feat1/upgrade1 - 2025-12-06
-  - [66fd620](https://github.com/drid-uniben/drid-con-ticket/commit/66fd62084881e63d609415db178d01eb71044f46) merge: pull request #2 from unibeninterns/dev - 2025-12-06
-  - [7f36fd0](https://github.com/drid-uniben/drid-con-ticket/commit/7f36fd082592c87e6e0c41d89915c14ad988a523) Merge branch 'feat1/upgrade1' into dev - 2025-12-06
-  - [dbb7fe1](https://github.com/drid-uniben/drid-con-ticket/commit/dbb7fe1cc09ae67fa6629b056c3f8f318915d634) feat: upgrade1.1 - 2025-12-06
-  - [c0bec8f](https://github.com/drid-uniben/drid-con-ticket/commit/c0bec8f070caffded5a7c0d2b5dab38e0c9b741c) feat: Create form. - 2025-12-05
-  - [f7f01be](https://github.com/drid-uniben/drid-con-ticket/commit/f7f01be37c502d9c07f239ba7377164ea6f8a0ea) merge: pull request #1 from unibeninterns/chore/update-readme - 2025-12-05
-  - [e90b642](https://github.com/drid-uniben/drid-con-ticket/commit/e90b642c4bb184bd4992d13ddbfdf2bd692423aa) chore: update readme - 2025-12-05
 - service-platform (26 commits)
   - [d841ea5](https://github.com/drid-uniben/service-platform/commit/d841ea58588c3f6ac53a21ffc7716b5266ebac2a) feat: add doc specifying api architecture (#4) - 2026-04-22
   - [799a3da](https://github.com/drid-uniben/service-platform/commit/799a3daaf94f9443758c0ce98ea86346cbcdc712) chore: Update copyright year and owner in LICENSE file (#2) - 2026-04-19
@@ -915,6 +863,27 @@ Commits:
   - [4a89fb2](https://github.com/drid-uniben/drid-uniben.org/commit/4a89fb2bf7c8e61d81f736aeca1ff2722bc5fa48) chore: Add right project title - 2026-02-08
   - [479d6ee](https://github.com/drid-uniben/drid-uniben.org/commit/479d6ee431a0795118f17a87b526f969918ac443) ci: Claim issue workflow - 2026-02-08
   - [4beb400](https://github.com/drid-uniben/drid-uniben.org/commit/4beb40097f5de544d6d1e2aba0b99b4d7bfffe4e) init: Initialize application - 2026-02-07
+- drid-con-ticket (20 commits)
+  - [9e90cf2](https://github.com/drid-uniben/drid-con-ticket/commit/9e90cf2eba8daa6a12be5c16312b59c7efa3d241) chore: Add security policy - 2026-02-16
+  - [fc709a2](https://github.com/drid-uniben/drid-con-ticket/commit/fc709a25d459ad6a227a1cd4224e770dd2a1846f) chore: Delete no longer useful doc files since new contribution flow will be its successor - 2026-02-16
+  - [b1f954c](https://github.com/drid-uniben/drid-con-ticket/commit/b1f954cad3b88eebabea77e674e56072af3be907) chore: Update claim issue workflow with dev link to contributing.md - 2026-02-16
+  - [ea6c267](https://github.com/drid-uniben/drid-con-ticket/commit/ea6c267e699038c08f48197dbe590d9cf0a8acb7) chore: Allow blank issues - 2026-02-16
+  - [40fa8ee](https://github.com/drid-uniben/drid-con-ticket/commit/40fa8eefd09e9465c8c282f67c7304942e39df94) chore: Delete git file, not sure what it was supposed to be doing? - 2026-02-16
+  - [a88ecdf](https://github.com/drid-uniben/drid-con-ticket/commit/a88ecdf907afac57d21e551a98e7214512dcd39c) feat: Add GitHub Actions workflows for issue management and PR handling (#23) - 2026-02-16
+  - [79b65bb](https://github.com/drid-uniben/drid-con-ticket/commit/79b65bb6554e4976da3f2d30957bbe1b53795a7b) chore: Add Contributor Covenant Code of Conduct - 2026-02-16
+  - [3e49636](https://github.com/drid-uniben/drid-con-ticket/commit/3e49636304212fd522f4129cbc1b6261b9b06b63) Merge pull request #21 from drid-uniben/feats/manual-check-in-and-other-stuff - 2026-02-13
+  - [7bac17a](https://github.com/drid-uniben/drid-con-ticket/commit/7bac17a75cff3ac1a543855b523f50cc327cfbc3) fix: Fix build/lint errors - 2026-01-20
+  - [3193f2a](https://github.com/drid-uniben/drid-con-ticket/commit/3193f2a75fed968695917b164433c74ccf803957) fix: Cliet lint and build error - 2026-01-19
+  - [ba1c1ee](https://github.com/drid-uniben/drid-con-ticket/commit/ba1c1ee0ffebf0428595958405ac0828e70a2705) chore: Updates - 2026-01-19
+  - [a657b68](https://github.com/drid-uniben/drid-con-ticket/commit/a657b68d8f066ac2165c93ce755c25b398ba93ff) feat: Enhance receipt handling in admin dashboard with loading state and error management - 2025-12-17
+  - [0ab1ad2](https://github.com/drid-uniben/drid-con-ticket/commit/0ab1ad26d8542c5136bf2dd8bd81de0dc3c19c5e) feat: Change checkedIn property to checkInStatus in Attendee type and update display logic in admin dashboard - 2025-12-17
+  - [34d3d57](https://github.com/drid-uniben/drid-con-ticket/commit/34d3d57c5fe7537300042d960d02c73516873402) feat: Add ticketsent property to attendee and update on registration approval - 2025-12-17
+  - [05f165c](https://github.com/drid-uniben/drid-con-ticket/commit/05f165c02df0f436117a4a2328f38226acb55105) feat: Update admin dashboard to center align 'Checked In' status and improve display of check-in status icons - 2025-12-17
+  - [ea95340](https://github.com/drid-uniben/drid-con-ticket/commit/ea95340ee5b6988ba47b7781e1c750c46726badc) feat: Implement confirm dialog for attendee approval and decline actions in admin dashboard - 2025-12-17
+  - [1f3a359](https://github.com/drid-uniben/drid-con-ticket/commit/1f3a3591a91804263b1aaea30b3ae29f2539b501) feat: Enhance admin dashboard data fetching and update API method for dashboard data retrieval - 2025-12-17
+  - [7b0971a](https://github.com/drid-uniben/drid-con-ticket/commit/7b0971aff42398d97acd7be37f6979b23cbfb1e4) feat: Add designation to manual registration form, and make field compulsory. Also make secure status for nodemail transport automatically generated - 2025-12-17
+  - [dfa41da](https://github.com/drid-uniben/drid-con-ticket/commit/dfa41dac111319d33895f5e82496b229ed85a8e2) chore: Ignore uploads folder - 2025-12-17
+  - [615afb1](https://github.com/drid-uniben/drid-con-ticket/commit/615afb1c4c23ccb57d9780dcb1696874a2017f77) fix: Update package name to dridcon-backend and improve token expiration calculations - 2025-12-17
 - ubjh (17 commits)
   - [aac603d](https://github.com/drid-uniben/ubjh/commit/aac603d77dd930420db3bde6f3197708228ca386) Merge pull request #7 from drid-uniben/Osalotioman-patch-1 - 2026-05-20
   - [edb7638](https://github.com/drid-uniben/ubjh/commit/edb7638208c9eda25c50b61871f6186ba22568f3) Delete CLAUDE.md - 2026-05-20
@@ -1024,16 +993,6 @@ PRs:
   - [#9](https://github.com/drid-uniben/drid-intern/pull/9) sync: Sync production with development - merged, updated 2026-02-22
   - [#7](https://github.com/drid-uniben/drid-intern/pull/7) refactor: Simplify RouteGuard logic by removing local state and conso… - merged, updated 2026-02-21
   - [#1](https://github.com/drid-uniben/drid-intern/pull/1) Configure CI for backend with PostgreSQL service - merged, updated 2026-02-20
-- drid-con-ticket (9 PRs)
-  - [#23](https://github.com/drid-uniben/drid-con-ticket/pull/23) feat: Add GitHub Actions workflows for issue management and PR handling - merged, updated 2026-02-16
-  - [#21](https://github.com/drid-uniben/drid-con-ticket/pull/21) fix: Fix build/lint errors - merged, updated 2026-02-13
-  - [#20](https://github.com/drid-uniben/drid-con-ticket/pull/20) feat: Add manual check-ins, agent scan history, and client/server CI workflows - merged, updated 2026-01-20
-  - [#9](https://github.com/drid-uniben/drid-con-ticket/pull/9) fixes: Multiple fixes across multiple aspects of the codebase - merged, updated 2025-12-18
-  - [#5](https://github.com/drid-uniben/drid-con-ticket/pull/5) feat: Remove password fields from registration forms as per updated specifications - merged, updated 2025-12-06
-  - [#4](https://github.com/drid-uniben/drid-con-ticket/pull/4) Feat1/upgrade1 - merged, updated 2025-12-06
-  - [#3](https://github.com/drid-uniben/drid-con-ticket/pull/3) [WIP] : Major update - merged, updated 2025-12-06
-  - [#2](https://github.com/drid-uniben/drid-con-ticket/pull/2) update feat/upgrade1 with dev - merged, updated 2025-12-06
-  - [#1](https://github.com/drid-uniben/drid-con-ticket/pull/1) chore: update readme - merged, updated 2025-12-05
 - org-structure (5 PRs)
   - [#9](https://github.com/drid-uniben/org-structure/pull/9) Update weekly-intern-progress.yml - merged, updated 2026-06-23
   - [#8](https://github.com/drid-uniben/org-structure/pull/8) chore: Remove Afahakan Precious from interns.json - merged, updated 2026-05-28
@@ -1061,6 +1020,11 @@ PRs:
   - [#3](https://github.com/drid-uniben/email-service/pull/3) chore: Add Apache License 2.0 to the project - merged, updated 2026-03-10
   - [#2](https://github.com/drid-uniben/email-service/pull/2) feat: add issue templates, workflows for claiming, disclaiming, proposing, and withdrawing PRs, and implement CI/CD processes - merged, updated 2026-03-10
   - [#1](https://github.com/drid-uniben/email-service/pull/1) feat: enhance email service with SMTP provider and webhook registration - merged, updated 2026-03-10
+- drid-con-ticket (4 PRs)
+  - [#23](https://github.com/drid-uniben/drid-con-ticket/pull/23) feat: Add GitHub Actions workflows for issue management and PR handling - merged, updated 2026-02-16
+  - [#21](https://github.com/drid-uniben/drid-con-ticket/pull/21) fix: Fix build/lint errors - merged, updated 2026-02-13
+  - [#20](https://github.com/drid-uniben/drid-con-ticket/pull/20) feat: Add manual check-ins, agent scan history, and client/server CI workflows - merged, updated 2026-01-20
+  - [#9](https://github.com/drid-uniben/drid-con-ticket/pull/9) fixes: Multiple fixes across multiple aspects of the codebase - merged, updated 2025-12-18
 - service-platform (3 PRs)
   - [#4](https://github.com/drid-uniben/service-platform/pull/4) feat: add doc specifying api architecture - merged, updated 2026-04-22
   - [#2](https://github.com/drid-uniben/service-platform/pull/2) chore: Update copyright year and owner in LICENSE file - merged, updated 2026-04-19
@@ -1125,23 +1089,19 @@ feat: Enhance challenge description handling with markdown link validation and r
   - [#37](https://github.com/drid-uniben/drid-con-ticket/pull/37) Add approve builds to pnpm workspace file for both server and client modules - merged, updated 2026-11-12
 
 ### Light Ebube (@Lyteking)
-Total commits: 6
-Total PRs: 4
+Total commits: 3
+Total PRs: 3
 
 Commits:
-- drid-con-ticket (6 commits)
+- drid-con-ticket (3 commits)
   - [fe8416d](https://github.com/drid-uniben/drid-con-ticket/commit/fe8416de0a662d075a8e47216a20cade36e1fc03) Rewrite admin dashboard and fix CI issues (#36) - 2026-11-18
   - [2883fec](https://github.com/drid-uniben/drid-con-ticket/commit/2883fecca312070429783f7a2eea88bc031a735c) Fixed the logo on the registration page and handled error logs properly in the login page - 2025-12-10
   - [baa2dc6](https://github.com/drid-uniben/drid-con-ticket/commit/baa2dc62527f7336d32315becbfd41a6f4e81584) Added the QR scanner in the Agent page - 2025-12-09
-  - [2cab393](https://github.com/drid-uniben/drid-con-ticket/commit/2cab393055cbb47621c2648ee493667c277d4421) Fixed the upload image field and modified not found page - 2025-12-07
-  - [3b19d48](https://github.com/drid-uniben/drid-con-ticket/commit/3b19d486013642737b6919a73f76515df4d56947) Fixed some of the issues in the TODO.md file - 2025-12-07
-  - [cea1c9f](https://github.com/drid-uniben/drid-con-ticket/commit/cea1c9f226829f8b89b8ba2622d44b9f82e2ccb0) Fixed some of the issues in the TODO.md file - 2025-12-06
 
 PRs:
-- drid-con-ticket (3 PRs)
+- drid-con-ticket (2 PRs)
   - [#36](https://github.com/drid-uniben/drid-con-ticket/pull/36) Rewrite admin dashboard and fix CI issues - merged, updated 2026-11-18
   - [#8](https://github.com/drid-uniben/drid-con-ticket/pull/8) Added the QR scanner in the Agent page - merged, updated 2025-12-09
-  - [#6](https://github.com/drid-uniben/drid-con-ticket/pull/6) Fixed some of the issues in the TODO.md file - merged, updated 2025-12-07
 - research-diploma-client (1 PR)
   - [#2](https://github.com/drid-uniben/research-diploma-client/pull/2) lyte updates - open, updated 2026-01-21
 
